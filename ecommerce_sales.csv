@@ -1,0 +1,1201 @@
+OrderID,OrderDate,CustomerID,CustomerSegment,Region,Product,Category,Quantity,UnitPrice,DiscountRate
+ORD00001,2024-03-06,C0053,VIP,North,Shoes,Fashion,3,92.32,0.1
+ORD00002,2025-06-21,C0131,VIP,South,Watch,Accessories,3,109.29,0.05
+ORD00003,2025-07-25,C0024,New,East,Coffee Maker,Home,2,93.71,0.0
+ORD00004,2025-09-19,C0018,VIP,West,Backpack,Fashion,3,47.79,0.05
+ORD00005,2025-05-10,C0143,Returning,North,Headphones,Electronics,3,74.4,0.0
+ORD00006,2025-11-05,C0020,New,South,Desk Lamp,Home,3,33.54,0.05
+ORD00007,2024-12-04,C0245,Returning,South,Shoes,Fashion,1,79.43,0.1
+ORD00008,2025-04-05,C0219,New,South,Smartphone,Electronics,3,453.49,0.15
+ORD00009,2024-06-24,C0208,Returning,West,Headphones,Electronics,3,69.6,0.0
+ORD00010,2024-12-10,C0010,New,North,Watch,Accessories,3,118.82,0.1
+ORD00011,2024-11-17,C0150,Returning,East,Shoes,Fashion,3,86.33,0.1
+ORD00012,2024-03-07,C0256,Returning,North,Smartphone,Electronics,2,372.71,0.05
+ORD00013,2025-12-26,C0239,Returning,South,Headphones,Electronics,3,67.05,0.0
+ORD00014,2024-04-02,C0109,New,West,Watch,Accessories,2,124.73,0.05
+ORD00015,2024-09-01,C0187,Returning,North,Laptop,Electronics,1,684.69,0.05
+ORD00016,2025-11-16,C0063,Returning,South,Backpack,Fashion,1,44.42,0.05
+ORD00017,2025-03-19,C0096,Returning,West,Laptop,Electronics,2,590.41,0.2
+ORD00018,2024-11-30,C0206,New,South,Desk Lamp,Home,1,37.34,0.1
+ORD00019,2024-02-27,C0188,Returning,South,Desk Lamp,Home,1,34.63,0.0
+ORD00020,2025-02-03,C0173,Returning,South,Coffee Maker,Home,1,100.89,0.1
+ORD00021,2024-04-12,C0205,Returning,North,Backpack,Fashion,2,40.51,0.05
+ORD00022,2024-05-17,C0207,VIP,North,Headphones,Electronics,1,67.86,0.1
+ORD00023,2025-12-24,C0040,Returning,West,Smartphone,Electronics,2,429.16,0.0
+ORD00024,2024-12-07,C0115,Returning,West,Laptop,Electronics,3,647.92,0.05
+ORD00025,2025-01-31,C0221,New,South,Headphones,Electronics,2,71.97,0.05
+ORD00026,2024-09-22,C0083,Returning,North,Coffee Maker,Home,3,86.8,0.1
+ORD00027,2024-03-27,C0084,VIP,North,Backpack,Fashion,1,47.45,0.1
+ORD00028,2025-12-13,C0081,Returning,West,Laptop,Electronics,1,658.56,0.05
+ORD00029,2025-12-05,C0236,VIP,South,Desk Lamp,Home,1,33.24,0.05
+ORD00030,2024-05-12,C0040,Returning,West,Laptop,Electronics,1,639.88,0.2
+ORD00031,2025-09-10,C0006,Returning,West,Coffee Maker,Home,3,95.43,0.0
+ORD00032,2024-10-26,C0002,New,West,Laptop,Electronics,2,688.5,0.0
+ORD00033,2024-01-24,C0096,VIP,East,Coffee Maker,Home,1,87.09,0.0
+ORD00034,2024-02-02,C0130,New,East,Smartphone,Electronics,1,447.96,0.2
+ORD00035,2025-11-14,C0253,Returning,North,Headphones,Electronics,1,68.37,0.1
+ORD00036,2025-11-09,C0007,Returning,East,Backpack,Fashion,3,41.76,0.15
+ORD00037,2025-08-26,C0254,Returning,South,Headphones,Electronics,1,82.7,0.05
+ORD00038,2025-01-06,C0130,Returning,North,Desk Lamp,Home,2,33.21,0.15
+ORD00039,2024-04-18,C0002,Returning,West,Headphones,Electronics,2,68.53,0.05
+ORD00040,2024-05-12,C0221,New,North,Coffee Maker,Home,3,94.26,0.1
+ORD00041,2024-07-29,C0199,VIP,East,Watch,Accessories,3,112.3,0.05
+ORD00042,2025-07-04,C0030,VIP,East,Smartphone,Electronics,2,407.32,0.05
+ORD00043,2024-07-19,C0219,New,West,Headphones,Electronics,2,70.26,0.1
+ORD00044,2025-10-06,C0083,New,South,Backpack,Fashion,1,41.18,0.15
+ORD00045,2025-10-31,C0119,New,North,Headphones,Electronics,3,71.12,0.0
+ORD00046,2025-06-02,C0135,New,East,Headphones,Electronics,1,66.96,0.1
+ORD00047,2025-08-28,C0140,New,North,Shoes,Fashion,1,92.65,0.15
+ORD00048,2025-10-11,C0074,New,North,Headphones,Electronics,1,76.28,0.05
+ORD00049,2025-11-07,C0106,New,West,Headphones,Electronics,2,81.0,0.0
+ORD00050,2025-09-03,C0151,Returning,West,Desk Lamp,Home,3,39.03,0.15
+ORD00051,2025-03-26,C0252,Returning,West,Headphones,Electronics,3,75.65,0.05
+ORD00052,2025-07-27,C0113,Returning,South,Backpack,Fashion,2,42.48,0.0
+ORD00053,2025-03-17,C0113,Returning,South,Smartphone,Electronics,1,406.53,0.0
+ORD00054,2024-06-21,C0201,Returning,South,Desk Lamp,Home,1,38.5,0.05
+ORD00055,2025-12-03,C0200,New,East,Backpack,Fashion,3,48.29,0.05
+ORD00056,2024-05-09,C0239,Returning,North,Headphones,Electronics,3,78.51,0.15
+ORD00057,2025-04-10,C0189,VIP,North,Watch,Accessories,1,108.03,0.15
+ORD00058,2024-05-03,C0243,New,West,Backpack,Fashion,3,48.05,0.1
+ORD00059,2025-06-11,C0034,Returning,East,Laptop,Electronics,2,668.12,0.0
+ORD00060,2024-12-13,C0135,Returning,South,Shoes,Fashion,2,90.38,0.1
+ORD00061,2024-04-11,C0127,Returning,East,Headphones,Electronics,3,68.11,0.0
+ORD00062,2025-11-04,C0213,New,West,Backpack,Fashion,3,43.2,0.15
+ORD00063,2025-08-04,C0023,Returning,West,Smartphone,Electronics,2,385.49,0.0
+ORD00064,2025-06-23,C0094,Returning,West,Watch,Accessories,2,121.53,0.15
+ORD00065,2024-04-12,C0111,VIP,North,Desk Lamp,Home,2,36.83,0.2
+ORD00066,2025-10-03,C0142,Returning,North,Headphones,Electronics,2,76.59,0.1
+ORD00067,2025-06-12,C0004,VIP,South,Smartphone,Electronics,3,415.82,0.05
+ORD00068,2025-06-23,C0178,Returning,South,Headphones,Electronics,3,83.95,0.15
+ORD00069,2024-02-01,C0163,VIP,North,Desk Lamp,Home,1,36.39,0.1
+ORD00070,2025-09-23,C0211,VIP,North,Headphones,Electronics,1,68.57,0.1
+ORD00071,2024-07-30,C0214,Returning,East,Laptop,Electronics,2,572.85,0.0
+ORD00072,2025-12-05,C0252,Returning,West,Coffee Maker,Home,1,84.9,0.15
+ORD00073,2025-09-10,C0030,Returning,North,Coffee Maker,Home,3,84.52,0.0
+ORD00074,2025-01-29,C0212,New,East,Backpack,Fashion,3,48.79,0.0
+ORD00075,2024-01-12,C0133,Returning,North,Watch,Accessories,1,133.83,0.1
+ORD00076,2024-01-04,C0097,New,North,Coffee Maker,Home,1,99.78,0.0
+ORD00077,2024-10-02,C0227,New,East,Shoes,Fashion,3,90.8,0.1
+ORD00078,2024-06-30,C0067,VIP,East,Smartphone,Electronics,3,427.86,0.1
+ORD00079,2024-04-25,C0034,New,North,Shoes,Fashion,1,83.04,0.05
+ORD00080,2025-11-23,C0105,Returning,East,Smartphone,Electronics,1,412.73,0.1
+ORD00081,2024-04-22,C0240,Returning,North,Headphones,Electronics,2,76.59,0.0
+ORD00082,2024-12-14,C0154,Returning,East,Headphones,Electronics,2,76.3,0.1
+ORD00083,2025-03-05,C0052,Returning,South,Smartphone,Electronics,2,448.97,0.05
+ORD00084,2025-01-19,C0034,Returning,West,Shoes,Fashion,2,89.83,0.15
+ORD00085,2025-06-20,C0100,New,South,Watch,Accessories,2,114.66,0.15
+ORD00086,2024-02-10,C0147,New,South,Coffee Maker,Home,1,84.87,0.0
+ORD00087,2025-06-18,C0184,New,West,Watch,Accessories,1,106.02,0.15
+ORD00088,2025-06-02,C0131,VIP,West,Backpack,Fashion,1,40.89,0.05
+ORD00089,2024-11-24,C0196,Returning,South,Smartphone,Electronics,3,438.92,0.1
+ORD00090,2024-08-31,C0185,Returning,North,Headphones,Electronics,1,75.45,0.0
+ORD00091,2025-11-03,C0170,Returning,North,Shoes,Fashion,3,91.92,0.2
+ORD00092,2025-09-08,C0125,New,South,Laptop,Electronics,2,689.83,0.05
+ORD00093,2024-08-11,C0051,Returning,South,Desk Lamp,Home,1,31.18,0.0
+ORD00094,2025-12-28,C0219,Returning,West,Shoes,Fashion,2,76.52,0.0
+ORD00095,2025-02-10,C0189,Returning,South,Backpack,Fashion,2,47.84,0.0
+ORD00096,2025-10-06,C0180,Returning,West,Coffee Maker,Home,2,94.6,0.1
+ORD00097,2024-11-10,C0152,Returning,South,Backpack,Fashion,3,48.78,0.0
+ORD00098,2025-01-12,C0102,New,North,Smartphone,Electronics,1,462.07,0.1
+ORD00099,2024-08-19,C0110,Returning,South,Laptop,Electronics,1,716.68,0.05
+ORD00100,2025-02-18,C0186,Returning,West,Headphones,Electronics,1,78.65,0.1
+ORD00101,2025-10-04,C0075,Returning,West,Watch,Accessories,2,131.62,0.1
+ORD00102,2024-12-02,C0169,Returning,East,Headphones,Electronics,3,79.18,0.05
+ORD00103,2024-10-31,C0253,New,East,Desk Lamp,Home,3,33.22,0.1
+ORD00104,2024-01-04,C0228,Returning,West,Laptop,Electronics,1,693.27,0.05
+ORD00105,2024-08-25,C0058,Returning,East,Smartphone,Electronics,3,449.6,0.0
+ORD00106,2024-07-13,C0248,New,North,Coffee Maker,Home,3,84.44,0.05
+ORD00107,2025-11-11,C0193,Returning,East,Watch,Accessories,3,127.88,0.15
+ORD00108,2024-10-06,C0116,Returning,North,Headphones,Electronics,1,77.19,0.15
+ORD00109,2024-07-11,C0159,New,East,Laptop,Electronics,3,634.61,0.15
+ORD00110,2024-10-30,C0185,New,East,Smartphone,Electronics,3,455.62,0.0
+ORD00111,2024-03-24,C0176,Returning,South,Coffee Maker,Home,1,87.88,0.0
+ORD00112,2024-11-06,C0139,Returning,North,Desk Lamp,Home,3,33.29,0.05
+ORD00113,2024-05-16,C0129,Returning,West,Watch,Accessories,3,122.74,0.05
+ORD00114,2024-09-08,C0145,Returning,North,Smartphone,Electronics,1,376.37,0.0
+ORD00115,2025-12-05,C0251,Returning,West,Smartphone,Electronics,2,411.97,0.2
+ORD00116,2025-12-17,C0232,Returning,West,Coffee Maker,Home,1,88.96,0.0
+ORD00117,2025-12-20,C0223,New,North,Backpack,Fashion,3,46.66,0.0
+ORD00118,2024-05-09,C0066,Returning,West,Coffee Maker,Home,1,90.06,0.1
+ORD00119,2025-04-09,C0067,VIP,West,Shoes,Fashion,2,95.09,0.1
+ORD00120,2024-07-14,C0112,VIP,East,Headphones,Electronics,3,76.12,0.0
+ORD00121,2025-07-23,C0193,New,North,Shoes,Fashion,2,75.53,0.2
+ORD00122,2024-02-07,C0206,New,South,Laptop,Electronics,1,643.0,0.05
+ORD00123,2025-09-14,C0117,New,North,Smartphone,Electronics,1,375.7,0.1
+ORD00124,2024-12-24,C0108,New,West,Smartphone,Electronics,2,369.77,0.0
+ORD00125,2024-03-22,C0144,Returning,West,Shoes,Fashion,2,81.6,0.05
+ORD00126,2025-01-22,C0225,New,East,Smartphone,Electronics,1,394.04,0.05
+ORD00127,2025-06-27,C0225,New,East,Desk Lamp,Home,1,31.21,0.05
+ORD00128,2025-03-17,C0243,New,North,Headphones,Electronics,1,82.54,0.0
+ORD00129,2024-04-22,C0060,Returning,East,Backpack,Fashion,1,42.21,0.1
+ORD00130,2024-12-27,C0234,VIP,West,Coffee Maker,Home,1,97.72,0.0
+ORD00131,2024-07-31,C0237,New,West,Desk Lamp,Home,1,34.62,0.1
+ORD00132,2025-06-20,C0078,Returning,North,Smartphone,Electronics,3,450.16,0.1
+ORD00133,2025-04-09,C0100,New,North,Laptop,Electronics,1,576.65,0.0
+ORD00134,2025-04-26,C0033,Returning,West,Watch,Accessories,3,126.87,0.0
+ORD00135,2024-06-21,C0207,VIP,East,Headphones,Electronics,1,78.48,0.0
+ORD00136,2024-07-12,C0101,VIP,North,Laptop,Electronics,1,726.92,0.1
+ORD00137,2024-03-07,C0188,Returning,North,Shoes,Fashion,3,87.48,0.0
+ORD00138,2024-04-06,C0014,New,East,Backpack,Fashion,1,48.63,0.0
+ORD00139,2025-09-11,C0137,Returning,South,Headphones,Electronics,3,76.99,0.1
+ORD00140,2025-01-24,C0039,Returning,South,Shoes,Fashion,3,90.27,0.2
+ORD00141,2025-11-20,C0245,VIP,North,Watch,Accessories,1,120.58,0.05
+ORD00142,2025-04-25,C0070,New,North,Backpack,Fashion,2,41.21,0.2
+ORD00143,2025-11-03,C0229,VIP,East,Desk Lamp,Home,3,32.58,0.05
+ORD00144,2025-04-17,C0139,Returning,West,Shoes,Fashion,2,89.93,0.1
+ORD00145,2024-11-20,C0131,New,North,Desk Lamp,Home,1,38.07,0.1
+ORD00146,2024-11-11,C0210,VIP,East,Laptop,Electronics,3,724.76,0.05
+ORD00147,2025-04-04,C0101,Returning,South,Smartphone,Electronics,2,430.96,0.1
+ORD00148,2025-02-24,C0095,New,South,Shoes,Fashion,3,78.81,0.05
+ORD00149,2024-08-30,C0190,New,North,Backpack,Fashion,1,43.27,0.2
+ORD00150,2024-12-11,C0254,Returning,North,Coffee Maker,Home,3,89.94,0.0
+ORD00151,2024-02-11,C0024,Returning,West,Headphones,Electronics,2,66.81,0.05
+ORD00152,2025-05-07,C0082,VIP,West,Headphones,Electronics,2,70.54,0.0
+ORD00153,2025-07-18,C0154,New,North,Desk Lamp,Home,3,39.05,0.2
+ORD00154,2025-11-19,C0194,Returning,East,Shoes,Fashion,1,76.78,0.15
+ORD00155,2025-01-15,C0098,Returning,East,Headphones,Electronics,1,68.89,0.15
+ORD00156,2025-06-24,C0008,New,West,Smartphone,Electronics,1,410.41,0.1
+ORD00157,2025-03-17,C0101,Returning,South,Headphones,Electronics,3,82.13,0.0
+ORD00158,2025-03-27,C0229,VIP,East,Smartphone,Electronics,1,414.95,0.0
+ORD00159,2025-02-23,C0087,New,North,Smartphone,Electronics,3,423.11,0.0
+ORD00160,2024-01-27,C0074,Returning,South,Coffee Maker,Home,3,101.32,0.05
+ORD00161,2024-10-14,C0048,Returning,West,Shoes,Fashion,2,77.49,0.0
+ORD00162,2025-09-01,C0043,New,South,Headphones,Electronics,3,75.98,0.0
+ORD00163,2024-10-04,C0019,Returning,South,Desk Lamp,Home,1,33.5,0.1
+ORD00164,2025-01-21,C0213,Returning,East,Headphones,Electronics,2,83.79,0.15
+ORD00165,2025-09-05,C0243,Returning,South,Desk Lamp,Home,1,33.67,0.0
+ORD00166,2025-04-25,C0055,Returning,West,Watch,Accessories,2,128.46,0.0
+ORD00167,2024-07-28,C0229,Returning,North,Laptop,Electronics,2,726.97,0.0
+ORD00168,2025-08-06,C0040,New,West,Headphones,Electronics,1,77.38,0.05
+ORD00169,2024-10-29,C0019,VIP,South,Shoes,Fashion,3,88.26,0.1
+ORD00170,2025-01-19,C0152,Returning,North,Headphones,Electronics,2,78.21,0.15
+ORD00171,2024-07-30,C0196,New,East,Watch,Accessories,3,134.16,0.05
+ORD00172,2024-09-21,C0233,Returning,East,Smartphone,Electronics,3,444.04,0.05
+ORD00173,2025-03-06,C0105,Returning,South,Desk Lamp,Home,2,34.32,0.1
+ORD00174,2024-12-05,C0035,Returning,East,Headphones,Electronics,2,67.65,0.1
+ORD00175,2024-08-10,C0245,New,West,Smartphone,Electronics,1,389.54,0.1
+ORD00176,2025-10-29,C0073,Returning,South,Headphones,Electronics,3,70.95,0.0
+ORD00177,2025-10-30,C0200,Returning,West,Headphones,Electronics,3,75.76,0.1
+ORD00178,2025-06-28,C0136,Returning,South,Backpack,Fashion,1,43.06,0.2
+ORD00179,2025-02-02,C0095,VIP,South,Smartphone,Electronics,1,457.81,0.1
+ORD00180,2025-09-11,C0116,New,East,Smartphone,Electronics,3,424.49,0.05
+ORD00181,2025-08-14,C0244,Returning,West,Desk Lamp,Home,1,38.56,0.15
+ORD00182,2025-12-29,C0182,Returning,North,Watch,Accessories,3,119.44,0.05
+ORD00183,2025-04-08,C0075,Returning,North,Headphones,Electronics,1,76.55,0.05
+ORD00184,2024-07-31,C0119,Returning,West,Headphones,Electronics,3,66.14,0.0
+ORD00185,2024-06-20,C0118,New,West,Watch,Accessories,1,108.93,0.05
+ORD00186,2025-11-22,C0076,New,West,Shoes,Fashion,1,87.44,0.15
+ORD00187,2025-11-17,C0059,New,East,Watch,Accessories,1,113.39,0.15
+ORD00188,2025-06-03,C0064,Returning,East,Headphones,Electronics,3,73.62,0.1
+ORD00189,2025-08-05,C0028,Returning,North,Desk Lamp,Home,2,39.2,0.05
+ORD00190,2024-03-27,C0055,Returning,North,Smartphone,Electronics,3,416.09,0.05
+ORD00191,2025-07-11,C0244,New,South,Watch,Accessories,2,129.57,0.15
+ORD00192,2024-06-20,C0070,VIP,North,Coffee Maker,Home,3,94.8,0.15
+ORD00193,2025-10-31,C0133,New,North,Headphones,Electronics,1,75.61,0.0
+ORD00194,2024-03-04,C0195,New,West,Watch,Accessories,2,106.6,0.1
+ORD00195,2024-01-20,C0119,New,West,Coffee Maker,Home,1,102.37,0.05
+ORD00196,2024-11-05,C0053,Returning,East,Watch,Accessories,2,113.01,0.1
+ORD00197,2025-06-06,C0169,New,West,Smartphone,Electronics,2,391.69,0.0
+ORD00198,2025-07-09,C0016,VIP,South,Headphones,Electronics,1,69.16,0.15
+ORD00199,2025-09-16,C0048,VIP,West,Backpack,Fashion,1,44.45,0.05
+ORD00200,2025-11-29,C0247,Returning,South,Headphones,Electronics,3,69.97,0.1
+ORD00201,2024-01-05,C0121,New,North,Shoes,Fashion,2,91.7,0.1
+ORD00202,2025-11-11,C0068,Returning,West,Shoes,Fashion,2,80.11,0.05
+ORD00203,2024-09-11,C0043,Returning,South,Smartphone,Electronics,2,396.89,0.05
+ORD00204,2025-04-12,C0156,Returning,West,Laptop,Electronics,3,572.17,0.0
+ORD00205,2025-07-22,C0219,New,West,Coffee Maker,Home,1,94.31,0.05
+ORD00206,2024-09-05,C0008,New,North,Backpack,Fashion,1,41.71,0.1
+ORD00207,2024-10-30,C0170,New,West,Shoes,Fashion,1,78.39,0.0
+ORD00208,2024-09-08,C0242,New,East,Laptop,Electronics,2,627.75,0.0
+ORD00209,2025-08-08,C0014,Returning,North,Desk Lamp,Home,3,31.64,0.0
+ORD00210,2024-10-24,C0180,VIP,East,Coffee Maker,Home,1,100.8,0.15
+ORD00211,2024-11-19,C0023,Returning,East,Smartphone,Electronics,1,402.25,0.15
+ORD00212,2025-11-07,C0076,New,West,Desk Lamp,Home,1,34.99,0.05
+ORD00213,2025-08-11,C0057,New,North,Backpack,Fashion,2,40.98,0.0
+ORD00214,2025-08-06,C0115,Returning,South,Backpack,Fashion,3,43.47,0.05
+ORD00215,2024-10-04,C0071,Returning,South,Desk Lamp,Home,3,34.09,0.0
+ORD00216,2024-10-07,C0253,New,South,Backpack,Fashion,2,45.59,0.0
+ORD00217,2025-01-23,C0225,Returning,North,Headphones,Electronics,1,79.02,0.05
+ORD00218,2025-07-08,C0048,Returning,East,Headphones,Electronics,3,80.88,0.15
+ORD00219,2025-12-26,C0240,New,East,Desk Lamp,Home,1,34.1,0.15
+ORD00220,2025-03-26,C0088,VIP,East,Backpack,Fashion,1,45.68,0.0
+ORD00221,2024-06-24,C0244,VIP,South,Shoes,Fashion,2,74.91,0.1
+ORD00222,2025-12-23,C0114,Returning,West,Shoes,Fashion,2,80.31,0.0
+ORD00223,2024-06-06,C0222,Returning,North,Desk Lamp,Home,2,38.89,0.15
+ORD00224,2025-12-04,C0132,Returning,South,Smartphone,Electronics,3,379.79,0.15
+ORD00225,2025-04-11,C0034,New,South,Backpack,Fashion,3,44.19,0.05
+ORD00226,2025-10-06,C0190,New,West,Coffee Maker,Home,3,90.08,0.0
+ORD00227,2025-11-18,C0163,New,East,Shoes,Fashion,2,88.88,0.0
+ORD00228,2025-07-31,C0243,New,North,Laptop,Electronics,2,644.03,0.05
+ORD00229,2025-02-23,C0052,Returning,South,Smartphone,Electronics,1,379.36,0.15
+ORD00230,2024-10-30,C0230,Returning,East,Laptop,Electronics,3,673.66,0.15
+ORD00231,2024-04-07,C0125,New,West,Laptop,Electronics,2,655.4,0.2
+ORD00232,2024-05-28,C0081,Returning,West,Smartphone,Electronics,3,460.62,0.0
+ORD00233,2025-10-28,C0188,VIP,East,Laptop,Electronics,1,702.21,0.0
+ORD00234,2025-09-28,C0045,New,West,Smartphone,Electronics,2,414.46,0.0
+ORD00235,2025-08-01,C0176,Returning,West,Smartphone,Electronics,1,466.81,0.0
+ORD00236,2025-01-30,C0163,Returning,North,Desk Lamp,Home,3,37.87,0.15
+ORD00237,2024-08-07,C0114,Returning,East,Shoes,Fashion,2,93.14,0.2
+ORD00238,2024-11-29,C0030,New,North,Smartphone,Electronics,2,406.05,0.05
+ORD00239,2025-02-19,C0023,New,North,Shoes,Fashion,3,93.79,0.1
+ORD00240,2025-09-20,C0173,VIP,West,Desk Lamp,Home,1,32.64,0.05
+ORD00241,2024-01-30,C0039,Returning,North,Laptop,Electronics,1,595.96,0.0
+ORD00242,2024-09-23,C0132,Returning,West,Shoes,Fashion,3,87.57,0.0
+ORD00243,2025-04-21,C0123,Returning,North,Desk Lamp,Home,3,33.72,0.0
+ORD00244,2025-03-29,C0110,New,North,Smartphone,Electronics,3,447.29,0.05
+ORD00245,2024-05-15,C0200,New,East,Backpack,Fashion,2,44.3,0.0
+ORD00246,2025-06-06,C0139,Returning,East,Headphones,Electronics,3,67.93,0.05
+ORD00247,2025-11-15,C0240,New,South,Desk Lamp,Home,2,34.88,0.05
+ORD00248,2025-06-20,C0156,Returning,West,Headphones,Electronics,2,77.48,0.0
+ORD00249,2024-12-27,C0188,Returning,East,Shoes,Fashion,3,76.03,0.15
+ORD00250,2025-10-22,C0079,Returning,South,Backpack,Fashion,2,48.85,0.1
+ORD00251,2025-07-22,C0164,Returning,West,Desk Lamp,Home,3,33.92,0.05
+ORD00252,2024-02-03,C0091,New,North,Shoes,Fashion,3,79.2,0.1
+ORD00253,2024-09-30,C0147,VIP,North,Watch,Accessories,2,131.37,0.0
+ORD00254,2025-08-09,C0050,Returning,West,Headphones,Electronics,1,71.24,0.05
+ORD00255,2024-05-03,C0209,New,North,Headphones,Electronics,3,72.44,0.05
+ORD00256,2024-06-30,C0039,Returning,North,Headphones,Electronics,1,75.9,0.1
+ORD00257,2024-06-24,C0115,New,West,Watch,Accessories,3,129.07,0.05
+ORD00258,2024-09-05,C0187,Returning,North,Headphones,Electronics,2,74.41,0.05
+ORD00259,2024-05-07,C0183,New,South,Headphones,Electronics,1,68.36,0.05
+ORD00260,2025-10-20,C0164,VIP,East,Watch,Accessories,1,132.38,0.05
+ORD00261,2025-03-31,C0132,Returning,West,Backpack,Fashion,3,49.21,0.15
+ORD00262,2025-07-09,C0128,Returning,South,Laptop,Electronics,1,646.44,0.05
+ORD00263,2025-07-12,C0052,Returning,West,Coffee Maker,Home,2,86.08,0.0
+ORD00264,2025-07-17,C0034,New,South,Coffee Maker,Home,3,103.89,0.0
+ORD00265,2025-08-24,C0160,New,South,Desk Lamp,Home,2,33.69,0.1
+ORD00266,2024-06-12,C0016,Returning,West,Laptop,Electronics,1,720.09,0.05
+ORD00267,2025-05-05,C0240,New,West,Headphones,Electronics,1,80.62,0.0
+ORD00268,2024-08-06,C0089,New,West,Coffee Maker,Home,3,88.96,0.0
+ORD00269,2024-01-04,C0159,New,West,Shoes,Fashion,2,79.96,0.1
+ORD00270,2025-06-23,C0095,New,West,Headphones,Electronics,3,66.08,0.1
+ORD00271,2024-06-01,C0037,Returning,South,Shoes,Fashion,1,91.32,0.0
+ORD00272,2024-04-24,C0114,VIP,South,Headphones,Electronics,2,69.52,0.05
+ORD00273,2025-01-19,C0170,VIP,South,Backpack,Fashion,2,50.22,0.05
+ORD00274,2024-02-22,C0108,New,South,Watch,Accessories,1,127.33,0.0
+ORD00275,2024-05-07,C0056,Returning,West,Shoes,Fashion,1,80.7,0.1
+ORD00276,2025-04-10,C0007,Returning,West,Headphones,Electronics,1,70.59,0.0
+ORD00277,2025-11-10,C0023,Returning,North,Coffee Maker,Home,1,92.7,0.0
+ORD00278,2024-11-12,C0065,New,West,Headphones,Electronics,3,82.51,0.15
+ORD00279,2025-01-17,C0140,New,West,Coffee Maker,Home,1,90.57,0.1
+ORD00280,2024-03-30,C0015,Returning,West,Desk Lamp,Home,3,36.92,0.05
+ORD00281,2025-12-20,C0111,New,North,Coffee Maker,Home,3,100.69,0.0
+ORD00282,2024-08-13,C0217,VIP,West,Shoes,Fashion,2,86.69,0.05
+ORD00283,2025-08-06,C0208,Returning,North,Watch,Accessories,1,125.13,0.05
+ORD00284,2024-11-27,C0102,Returning,South,Watch,Accessories,3,132.03,0.2
+ORD00285,2025-04-26,C0161,New,West,Desk Lamp,Home,2,31.59,0.05
+ORD00286,2025-01-12,C0203,Returning,South,Smartphone,Electronics,3,468.38,0.15
+ORD00287,2024-05-31,C0247,New,North,Backpack,Fashion,2,46.71,0.15
+ORD00288,2025-11-01,C0118,VIP,South,Shoes,Fashion,3,84.91,0.0
+ORD00289,2025-07-02,C0094,New,East,Smartphone,Electronics,1,464.87,0.0
+ORD00290,2025-01-18,C0143,Returning,East,Watch,Accessories,3,131.11,0.0
+ORD00291,2025-08-07,C0116,Returning,East,Headphones,Electronics,1,66.49,0.2
+ORD00292,2024-09-28,C0016,New,East,Shoes,Fashion,3,84.51,0.05
+ORD00293,2024-01-13,C0034,VIP,North,Coffee Maker,Home,3,91.57,0.1
+ORD00294,2024-05-03,C0076,New,North,Desk Lamp,Home,3,33.59,0.0
+ORD00295,2024-05-16,C0008,Returning,North,Laptop,Electronics,1,726.41,0.0
+ORD00296,2025-06-21,C0080,Returning,East,Watch,Accessories,2,123.77,0.15
+ORD00297,2025-11-17,C0018,Returning,North,Shoes,Fashion,3,81.86,0.05
+ORD00298,2025-07-25,C0180,Returning,South,Headphones,Electronics,1,70.43,0.15
+ORD00299,2025-04-17,C0196,Returning,North,Laptop,Electronics,3,691.34,0.0
+ORD00300,2025-04-20,C0089,Returning,East,Smartphone,Electronics,3,426.94,0.0
+ORD00301,2024-11-21,C0161,Returning,East,Backpack,Fashion,2,41.06,0.1
+ORD00302,2025-03-21,C0259,Returning,North,Shoes,Fashion,1,83.14,0.0
+ORD00303,2025-08-31,C0010,Returning,West,Headphones,Electronics,3,80.94,0.05
+ORD00304,2025-01-30,C0250,Returning,East,Backpack,Fashion,2,49.62,0.05
+ORD00305,2025-12-31,C0134,Returning,West,Laptop,Electronics,3,652.45,0.05
+ORD00306,2025-02-11,C0111,New,North,Desk Lamp,Home,2,34.58,0.0
+ORD00307,2025-03-05,C0185,Returning,North,Shoes,Fashion,1,90.49,0.1
+ORD00308,2025-12-14,C0051,Returning,South,Desk Lamp,Home,1,32.21,0.1
+ORD00309,2024-08-13,C0246,Returning,East,Watch,Accessories,2,112.24,0.15
+ORD00310,2024-12-25,C0091,New,South,Desk Lamp,Home,3,32.68,0.0
+ORD00311,2025-04-11,C0089,VIP,East,Desk Lamp,Home,2,39.12,0.05
+ORD00312,2024-10-20,C0059,Returning,South,Headphones,Electronics,3,75.51,0.15
+ORD00313,2024-06-25,C0250,New,South,Desk Lamp,Home,3,38.41,0.1
+ORD00314,2025-04-10,C0108,Returning,South,Shoes,Fashion,2,85.11,0.1
+ORD00315,2025-08-13,C0139,Returning,West,Smartphone,Electronics,2,382.42,0.0
+ORD00316,2024-02-11,C0254,New,South,Watch,Accessories,1,121.55,0.0
+ORD00317,2024-07-05,C0241,New,East,Headphones,Electronics,2,67.17,0.0
+ORD00318,2024-01-17,C0176,New,South,Headphones,Electronics,3,76.92,0.05
+ORD00319,2024-11-26,C0155,Returning,West,Coffee Maker,Home,3,83.85,0.0
+ORD00320,2025-05-13,C0052,VIP,East,Headphones,Electronics,1,77.88,0.1
+ORD00321,2025-09-28,C0193,New,North,Smartphone,Electronics,2,417.71,0.05
+ORD00322,2024-03-17,C0142,Returning,East,Watch,Accessories,2,106.13,0.05
+ORD00323,2025-04-06,C0225,Returning,South,Coffee Maker,Home,3,99.83,0.0
+ORD00324,2025-05-22,C0043,New,South,Laptop,Electronics,1,606.88,0.05
+ORD00325,2024-04-12,C0139,VIP,North,Desk Lamp,Home,3,32.49,0.15
+ORD00326,2025-01-13,C0052,VIP,West,Laptop,Electronics,3,691.03,0.2
+ORD00327,2024-05-19,C0244,Returning,East,Laptop,Electronics,2,704.57,0.1
+ORD00328,2025-04-11,C0183,Returning,East,Headphones,Electronics,2,79.32,0.0
+ORD00329,2025-01-17,C0034,New,East,Shoes,Fashion,2,81.17,0.2
+ORD00330,2025-12-10,C0136,New,East,Headphones,Electronics,1,74.35,0.15
+ORD00331,2025-11-23,C0154,VIP,East,Smartphone,Electronics,3,455.45,0.0
+ORD00332,2024-03-31,C0118,Returning,North,Backpack,Fashion,1,50.26,0.0
+ORD00333,2025-09-18,C0037,New,South,Laptop,Electronics,2,646.15,0.1
+ORD00334,2024-01-19,C0209,Returning,West,Shoes,Fashion,3,91.99,0.05
+ORD00335,2024-05-18,C0071,Returning,North,Coffee Maker,Home,1,94.76,0.0
+ORD00336,2024-04-07,C0180,Returning,South,Smartphone,Electronics,1,383.69,0.05
+ORD00337,2024-07-15,C0086,New,East,Laptop,Electronics,1,667.84,0.05
+ORD00338,2024-10-29,C0199,New,West,Headphones,Electronics,1,74.22,0.05
+ORD00339,2025-09-11,C0197,Returning,South,Backpack,Fashion,2,39.84,0.05
+ORD00340,2025-06-23,C0255,Returning,East,Watch,Accessories,1,132.74,0.0
+ORD00341,2025-10-22,C0256,New,West,Watch,Accessories,1,123.81,0.15
+ORD00342,2024-09-24,C0024,New,West,Shoes,Fashion,2,77.79,0.0
+ORD00343,2024-02-26,C0040,Returning,West,Coffee Maker,Home,2,90.98,0.05
+ORD00344,2024-01-14,C0206,New,East,Laptop,Electronics,1,719.48,0.0
+ORD00345,2025-02-04,C0254,Returning,South,Desk Lamp,Home,2,35.02,0.2
+ORD00346,2025-06-14,C0225,Returning,South,Shoes,Fashion,3,80.5,0.15
+ORD00347,2025-10-28,C0105,New,South,Headphones,Electronics,3,71.43,0.0
+ORD00348,2025-06-06,C0132,New,South,Headphones,Electronics,3,78.15,0.0
+ORD00349,2024-08-09,C0015,New,East,Shoes,Fashion,3,82.17,0.15
+ORD00350,2024-01-31,C0144,New,North,Smartphone,Electronics,3,373.53,0.05
+ORD00351,2025-05-10,C0059,Returning,East,Headphones,Electronics,3,80.52,0.15
+ORD00352,2024-10-30,C0030,Returning,East,Desk Lamp,Home,3,33.67,0.0
+ORD00353,2025-07-25,C0158,New,South,Backpack,Fashion,1,39.75,0.15
+ORD00354,2025-11-21,C0092,New,South,Headphones,Electronics,1,70.93,0.0
+ORD00355,2025-10-28,C0086,New,North,Smartphone,Electronics,2,403.77,0.0
+ORD00356,2024-06-14,C0012,Returning,East,Watch,Accessories,1,134.14,0.15
+ORD00357,2025-11-13,C0125,Returning,West,Watch,Accessories,1,127.62,0.15
+ORD00358,2024-03-30,C0129,VIP,North,Coffee Maker,Home,3,90.63,0.15
+ORD00359,2024-11-21,C0174,Returning,West,Laptop,Electronics,3,674.37,0.0
+ORD00360,2025-08-09,C0255,New,South,Coffee Maker,Home,2,85.83,0.0
+ORD00361,2025-04-26,C0013,New,West,Headphones,Electronics,2,73.07,0.05
+ORD00362,2025-09-21,C0014,New,South,Shoes,Fashion,3,81.49,0.05
+ORD00363,2024-09-30,C0144,Returning,South,Headphones,Electronics,2,72.33,0.1
+ORD00364,2025-12-06,C0151,New,West,Desk Lamp,Home,1,37.39,0.2
+ORD00365,2025-11-08,C0083,VIP,South,Headphones,Electronics,2,80.73,0.1
+ORD00366,2025-11-18,C0088,Returning,East,Shoes,Fashion,1,89.51,0.0
+ORD00367,2024-01-09,C0099,VIP,North,Shoes,Fashion,1,80.07,0.1
+ORD00368,2024-07-09,C0087,Returning,East,Headphones,Electronics,3,71.82,0.1
+ORD00369,2024-12-10,C0082,Returning,West,Headphones,Electronics,1,84.0,0.05
+ORD00370,2025-07-17,C0171,New,West,Laptop,Electronics,3,589.79,0.15
+ORD00371,2024-08-26,C0144,New,West,Shoes,Fashion,2,83.29,0.0
+ORD00372,2024-12-15,C0027,Returning,South,Laptop,Electronics,3,578.05,0.1
+ORD00373,2024-11-21,C0127,New,North,Desk Lamp,Home,1,37.09,0.15
+ORD00374,2025-11-17,C0122,New,South,Shoes,Fashion,2,80.86,0.0
+ORD00375,2025-04-30,C0086,New,South,Headphones,Electronics,2,70.71,0.1
+ORD00376,2025-05-21,C0070,Returning,West,Watch,Accessories,2,116.51,0.1
+ORD00377,2024-03-30,C0258,VIP,East,Watch,Accessories,3,107.29,0.05
+ORD00378,2025-08-08,C0184,Returning,West,Laptop,Electronics,2,659.67,0.0
+ORD00379,2024-02-29,C0117,Returning,West,Coffee Maker,Home,3,97.94,0.1
+ORD00380,2025-01-18,C0041,Returning,West,Laptop,Electronics,3,658.77,0.0
+ORD00381,2024-12-22,C0081,New,North,Headphones,Electronics,2,72.1,0.1
+ORD00382,2024-12-27,C0051,Returning,West,Watch,Accessories,3,111.35,0.0
+ORD00383,2025-03-04,C0019,New,East,Smartphone,Electronics,2,399.75,0.0
+ORD00384,2025-10-19,C0055,Returning,South,Watch,Accessories,1,132.93,0.1
+ORD00385,2025-09-29,C0077,VIP,East,Smartphone,Electronics,2,422.19,0.05
+ORD00386,2025-03-27,C0199,New,South,Laptop,Electronics,3,632.01,0.0
+ORD00387,2024-07-19,C0220,New,North,Watch,Accessories,1,119.89,0.15
+ORD00388,2024-01-20,C0087,New,North,Laptop,Electronics,2,612.99,0.2
+ORD00389,2024-04-07,C0082,New,West,Shoes,Fashion,2,86.64,0.05
+ORD00390,2025-06-22,C0145,New,East,Backpack,Fashion,2,48.98,0.05
+ORD00391,2024-08-25,C0003,New,East,Laptop,Electronics,1,685.55,0.0
+ORD00392,2025-12-25,C0231,VIP,North,Coffee Maker,Home,3,85.63,0.0
+ORD00393,2025-06-21,C0231,Returning,South,Shoes,Fashion,1,83.5,0.1
+ORD00394,2025-10-12,C0076,VIP,South,Headphones,Electronics,3,80.95,0.0
+ORD00395,2024-03-22,C0016,Returning,South,Backpack,Fashion,2,42.44,0.05
+ORD00396,2024-07-12,C0225,New,South,Smartphone,Electronics,2,400.39,0.0
+ORD00397,2025-08-12,C0252,New,West,Backpack,Fashion,3,41.04,0.1
+ORD00398,2024-11-15,C0047,New,West,Laptop,Electronics,1,579.37,0.1
+ORD00399,2024-09-02,C0220,New,South,Laptop,Electronics,3,664.37,0.1
+ORD00400,2024-08-11,C0132,Returning,North,Desk Lamp,Home,2,32.96,0.0
+ORD00401,2025-03-23,C0102,New,West,Watch,Accessories,2,127.29,0.15
+ORD00402,2025-01-20,C0141,VIP,East,Smartphone,Electronics,2,402.84,0.15
+ORD00403,2024-12-31,C0102,Returning,North,Shoes,Fashion,2,84.74,0.0
+ORD00404,2024-04-10,C0196,New,West,Desk Lamp,Home,1,31.84,0.0
+ORD00405,2024-04-21,C0220,Returning,East,Watch,Accessories,3,107.58,0.1
+ORD00406,2024-02-13,C0240,VIP,East,Watch,Accessories,3,122.48,0.0
+ORD00407,2024-02-13,C0099,New,West,Backpack,Fashion,2,44.32,0.1
+ORD00408,2024-01-05,C0016,Returning,North,Shoes,Fashion,1,84.62,0.1
+ORD00409,2025-09-13,C0050,Returning,East,Backpack,Fashion,2,46.7,0.1
+ORD00410,2025-08-06,C0028,Returning,South,Shoes,Fashion,2,87.17,0.0
+ORD00411,2025-12-14,C0048,Returning,North,Backpack,Fashion,3,40.58,0.1
+ORD00412,2025-10-19,C0190,VIP,South,Backpack,Fashion,3,45.99,0.0
+ORD00413,2024-01-27,C0204,New,North,Shoes,Fashion,3,82.31,0.0
+ORD00414,2024-04-27,C0246,New,North,Desk Lamp,Home,2,35.04,0.0
+ORD00415,2024-01-28,C0150,Returning,North,Smartphone,Electronics,3,447.47,0.15
+ORD00416,2025-10-20,C0243,Returning,West,Smartphone,Electronics,3,374.74,0.15
+ORD00417,2025-12-25,C0052,Returning,North,Headphones,Electronics,2,80.75,0.05
+ORD00418,2025-07-18,C0156,VIP,West,Coffee Maker,Home,3,89.92,0.0
+ORD00419,2024-02-11,C0227,New,North,Backpack,Fashion,2,44.6,0.05
+ORD00420,2025-05-28,C0238,New,East,Coffee Maker,Home,1,86.92,0.0
+ORD00421,2024-09-13,C0076,New,West,Shoes,Fashion,1,82.31,0.1
+ORD00422,2025-12-04,C0140,Returning,East,Desk Lamp,Home,3,37.76,0.1
+ORD00423,2025-01-10,C0046,New,West,Laptop,Electronics,3,721.46,0.1
+ORD00424,2024-08-29,C0136,New,South,Shoes,Fashion,1,85.15,0.05
+ORD00425,2024-04-10,C0161,New,South,Smartphone,Electronics,2,467.37,0.0
+ORD00426,2025-02-06,C0085,Returning,South,Shoes,Fashion,2,87.93,0.2
+ORD00427,2025-12-26,C0213,Returning,East,Headphones,Electronics,1,74.35,0.0
+ORD00428,2024-03-25,C0124,New,North,Shoes,Fashion,3,87.12,0.05
+ORD00429,2024-12-01,C0167,Returning,West,Desk Lamp,Home,2,30.93,0.1
+ORD00430,2024-09-27,C0242,VIP,North,Backpack,Fashion,2,47.12,0.15
+ORD00431,2024-10-05,C0092,Returning,North,Coffee Maker,Home,1,85.35,0.0
+ORD00432,2025-09-25,C0223,VIP,West,Headphones,Electronics,2,74.12,0.05
+ORD00433,2025-07-24,C0129,Returning,North,Headphones,Electronics,2,71.32,0.15
+ORD00434,2025-11-15,C0136,Returning,South,Desk Lamp,Home,3,34.25,0.1
+ORD00435,2024-12-24,C0205,New,East,Headphones,Electronics,1,77.06,0.0
+ORD00436,2024-08-09,C0023,Returning,South,Coffee Maker,Home,3,94.84,0.1
+ORD00437,2024-08-07,C0092,VIP,West,Coffee Maker,Home,1,102.37,0.15
+ORD00438,2024-09-13,C0186,New,East,Desk Lamp,Home,1,35.6,0.05
+ORD00439,2024-02-13,C0217,Returning,West,Headphones,Electronics,1,67.48,0.05
+ORD00440,2025-05-25,C0065,New,West,Shoes,Fashion,2,84.27,0.0
+ORD00441,2025-06-05,C0069,VIP,South,Watch,Accessories,3,122.16,0.15
+ORD00442,2024-09-05,C0018,Returning,West,Watch,Accessories,3,124.74,0.15
+ORD00443,2024-06-20,C0055,Returning,South,Watch,Accessories,3,118.64,0.15
+ORD00444,2025-01-27,C0238,New,South,Headphones,Electronics,1,81.13,0.05
+ORD00445,2024-05-13,C0193,Returning,East,Coffee Maker,Home,2,104.01,0.0
+ORD00446,2024-08-08,C0081,Returning,East,Shoes,Fashion,2,82.93,0.05
+ORD00447,2024-03-29,C0171,VIP,West,Coffee Maker,Home,2,100.6,0.0
+ORD00448,2024-07-18,C0094,Returning,North,Backpack,Fashion,1,42.68,0.1
+ORD00449,2024-05-04,C0016,VIP,West,Shoes,Fashion,1,94.15,0.05
+ORD00450,2024-12-28,C0246,VIP,South,Headphones,Electronics,3,80.75,0.0
+ORD00451,2025-09-14,C0146,Returning,East,Shoes,Fashion,3,82.71,0.15
+ORD00452,2025-01-06,C0209,New,West,Headphones,Electronics,3,69.07,0.1
+ORD00453,2024-08-07,C0087,VIP,East,Headphones,Electronics,1,81.49,0.0
+ORD00454,2024-10-22,C0066,Returning,South,Shoes,Fashion,1,85.25,0.15
+ORD00455,2024-11-09,C0042,VIP,South,Watch,Accessories,1,128.2,0.0
+ORD00456,2025-10-19,C0144,Returning,South,Smartphone,Electronics,1,425.55,0.0
+ORD00457,2025-08-07,C0258,Returning,North,Shoes,Fashion,1,89.22,0.1
+ORD00458,2025-01-25,C0047,New,North,Watch,Accessories,1,115.98,0.1
+ORD00459,2025-07-17,C0139,New,West,Laptop,Electronics,2,607.15,0.1
+ORD00460,2025-02-18,C0137,Returning,East,Watch,Accessories,3,130.65,0.1
+ORD00461,2024-11-15,C0007,VIP,North,Desk Lamp,Home,2,31.64,0.0
+ORD00462,2025-01-04,C0074,Returning,North,Backpack,Fashion,2,48.68,0.2
+ORD00463,2024-06-08,C0171,Returning,East,Laptop,Electronics,3,689.64,0.05
+ORD00464,2024-03-15,C0025,New,East,Headphones,Electronics,1,68.11,0.0
+ORD00465,2024-08-17,C0151,New,West,Backpack,Fashion,1,47.02,0.05
+ORD00466,2025-01-29,C0211,Returning,West,Laptop,Electronics,3,687.41,0.2
+ORD00467,2025-01-20,C0088,Returning,West,Smartphone,Electronics,2,438.09,0.1
+ORD00468,2025-03-21,C0167,Returning,South,Backpack,Fashion,1,40.89,0.0
+ORD00469,2025-08-05,C0055,New,East,Headphones,Electronics,1,66.81,0.15
+ORD00470,2024-11-20,C0067,VIP,South,Shoes,Fashion,1,80.56,0.1
+ORD00471,2025-07-04,C0254,Returning,West,Backpack,Fashion,1,40.18,0.2
+ORD00472,2024-02-11,C0034,Returning,North,Headphones,Electronics,2,80.63,0.1
+ORD00473,2025-02-03,C0248,New,East,Coffee Maker,Home,2,99.19,0.1
+ORD00474,2025-01-17,C0142,New,South,Laptop,Electronics,2,694.76,0.05
+ORD00475,2025-07-08,C0020,New,West,Backpack,Fashion,1,42.11,0.0
+ORD00476,2025-03-31,C0140,VIP,West,Shoes,Fashion,2,91.43,0.0
+ORD00477,2024-12-04,C0255,Returning,South,Shoes,Fashion,2,90.05,0.05
+ORD00478,2024-06-05,C0220,Returning,South,Headphones,Electronics,1,73.47,0.0
+ORD00479,2024-08-07,C0005,New,North,Laptop,Electronics,3,668.95,0.05
+ORD00480,2025-11-05,C0086,New,East,Headphones,Electronics,1,70.94,0.05
+ORD00481,2024-04-01,C0123,New,East,Laptop,Electronics,1,657.75,0.0
+ORD00482,2024-10-26,C0051,VIP,North,Desk Lamp,Home,1,31.71,0.0
+ORD00483,2025-02-20,C0102,New,West,Backpack,Fashion,2,50.26,0.0
+ORD00484,2025-09-26,C0080,VIP,North,Shoes,Fashion,2,82.63,0.15
+ORD00485,2024-12-18,C0106,Returning,West,Backpack,Fashion,2,50.05,0.0
+ORD00486,2025-03-23,C0031,New,South,Headphones,Electronics,3,75.6,0.1
+ORD00487,2025-08-24,C0203,New,West,Coffee Maker,Home,1,84.39,0.1
+ORD00488,2025-09-30,C0067,Returning,East,Backpack,Fashion,1,40.25,0.1
+ORD00489,2024-12-13,C0238,VIP,East,Backpack,Fashion,2,46.02,0.0
+ORD00490,2025-11-06,C0238,New,North,Shoes,Fashion,3,81.36,0.0
+ORD00491,2024-04-23,C0173,Returning,South,Headphones,Electronics,3,80.67,0.0
+ORD00492,2024-04-01,C0242,Returning,North,Watch,Accessories,1,133.18,0.15
+ORD00493,2024-05-17,C0180,New,North,Desk Lamp,Home,1,35.15,0.0
+ORD00494,2024-08-25,C0237,Returning,North,Desk Lamp,Home,1,37.5,0.2
+ORD00495,2024-03-23,C0042,New,East,Shoes,Fashion,1,81.34,0.0
+ORD00496,2024-07-05,C0244,Returning,East,Backpack,Fashion,2,40.98,0.15
+ORD00497,2024-05-22,C0046,New,East,Watch,Accessories,2,126.22,0.15
+ORD00498,2025-06-27,C0130,Returning,North,Backpack,Fashion,1,40.32,0.0
+ORD00499,2025-11-11,C0037,Returning,South,Backpack,Fashion,1,48.14,0.15
+ORD00500,2025-09-25,C0223,New,West,Shoes,Fashion,2,88.16,0.0
+ORD00501,2025-03-28,C0019,Returning,North,Backpack,Fashion,3,42.24,0.1
+ORD00502,2025-04-25,C0068,VIP,South,Headphones,Electronics,2,67.43,0.1
+ORD00503,2024-12-23,C0201,New,West,Backpack,Fashion,3,42.61,0.1
+ORD00504,2025-03-01,C0155,Returning,South,Headphones,Electronics,1,73.08,0.1
+ORD00505,2024-05-07,C0002,New,East,Headphones,Electronics,1,70.8,0.15
+ORD00506,2024-12-08,C0039,Returning,West,Laptop,Electronics,3,611.61,0.0
+ORD00507,2025-06-08,C0234,VIP,South,Laptop,Electronics,2,600.75,0.1
+ORD00508,2025-05-06,C0046,Returning,South,Shoes,Fashion,3,90.09,0.2
+ORD00509,2025-05-12,C0215,Returning,East,Headphones,Electronics,3,81.96,0.0
+ORD00510,2025-03-19,C0220,New,North,Shoes,Fashion,2,87.39,0.0
+ORD00511,2024-06-17,C0084,Returning,South,Shoes,Fashion,2,79.79,0.15
+ORD00512,2025-10-30,C0083,VIP,North,Headphones,Electronics,2,79.17,0.05
+ORD00513,2024-02-20,C0172,Returning,South,Watch,Accessories,3,130.63,0.15
+ORD00514,2024-03-04,C0065,Returning,East,Headphones,Electronics,2,70.0,0.0
+ORD00515,2025-08-21,C0194,VIP,East,Smartphone,Electronics,3,390.29,0.05
+ORD00516,2024-10-12,C0034,New,South,Desk Lamp,Home,3,37.94,0.2
+ORD00517,2024-07-12,C0244,New,West,Smartphone,Electronics,1,395.57,0.0
+ORD00518,2024-02-09,C0151,Returning,South,Watch,Accessories,3,124.06,0.1
+ORD00519,2024-11-16,C0098,Returning,East,Desk Lamp,Home,1,33.34,0.0
+ORD00520,2024-01-04,C0211,New,South,Backpack,Fashion,2,41.32,0.1
+ORD00521,2025-04-20,C0017,New,North,Smartphone,Electronics,1,402.99,0.05
+ORD00522,2024-07-20,C0033,VIP,South,Headphones,Electronics,2,78.4,0.15
+ORD00523,2025-01-29,C0149,New,West,Laptop,Electronics,1,684.53,0.1
+ORD00524,2024-02-22,C0122,New,West,Smartphone,Electronics,3,400.18,0.0
+ORD00525,2024-07-17,C0039,New,West,Backpack,Fashion,3,47.54,0.1
+ORD00526,2024-09-03,C0103,New,North,Backpack,Fashion,1,43.42,0.0
+ORD00527,2024-02-03,C0202,VIP,West,Laptop,Electronics,1,714.9,0.0
+ORD00528,2025-11-20,C0061,New,North,Watch,Accessories,1,122.9,0.1
+ORD00529,2025-01-30,C0046,VIP,East,Backpack,Fashion,1,50.26,0.1
+ORD00530,2024-12-15,C0182,Returning,North,Laptop,Electronics,3,707.25,0.05
+ORD00531,2025-04-01,C0007,New,North,Headphones,Electronics,3,74.85,0.0
+ORD00532,2025-11-17,C0076,New,North,Coffee Maker,Home,3,86.87,0.0
+ORD00533,2024-06-28,C0067,New,East,Backpack,Fashion,2,46.6,0.05
+ORD00534,2025-02-17,C0212,Returning,West,Desk Lamp,Home,1,37.2,0.15
+ORD00535,2025-01-18,C0055,New,North,Smartphone,Electronics,3,369.96,0.0
+ORD00536,2025-04-03,C0176,Returning,North,Watch,Accessories,2,128.37,0.1
+ORD00537,2024-07-04,C0218,Returning,South,Laptop,Electronics,2,615.77,0.0
+ORD00538,2024-01-25,C0256,New,East,Backpack,Fashion,3,41.1,0.15
+ORD00539,2024-08-03,C0035,New,East,Shoes,Fashion,2,83.76,0.0
+ORD00540,2025-01-10,C0064,New,South,Headphones,Electronics,1,83.17,0.0
+ORD00541,2025-04-25,C0035,Returning,North,Shoes,Fashion,3,93.55,0.0
+ORD00542,2024-08-04,C0032,Returning,West,Coffee Maker,Home,2,103.65,0.05
+ORD00543,2024-10-29,C0023,New,North,Shoes,Fashion,1,75.56,0.15
+ORD00544,2024-07-19,C0078,Returning,North,Laptop,Electronics,2,584.37,0.1
+ORD00545,2025-09-06,C0090,New,West,Headphones,Electronics,2,69.4,0.1
+ORD00546,2025-11-16,C0148,Returning,East,Backpack,Fashion,3,46.53,0.1
+ORD00547,2024-05-11,C0166,New,East,Shoes,Fashion,2,81.41,0.0
+ORD00548,2024-01-26,C0008,Returning,East,Laptop,Electronics,1,601.75,0.1
+ORD00549,2024-01-28,C0190,Returning,East,Shoes,Fashion,1,82.0,0.1
+ORD00550,2024-06-22,C0225,New,South,Desk Lamp,Home,2,37.15,0.05
+ORD00551,2024-04-09,C0023,New,East,Smartphone,Electronics,3,395.4,0.2
+ORD00552,2025-11-05,C0031,VIP,West,Laptop,Electronics,1,665.54,0.0
+ORD00553,2025-01-23,C0051,New,East,Backpack,Fashion,2,42.75,0.0
+ORD00554,2024-03-11,C0208,Returning,East,Smartphone,Electronics,1,370.86,0.05
+ORD00555,2025-02-06,C0231,New,East,Coffee Maker,Home,2,92.87,0.15
+ORD00556,2024-02-19,C0118,New,South,Headphones,Electronics,3,66.47,0.0
+ORD00557,2024-09-01,C0049,Returning,South,Coffee Maker,Home,2,90.27,0.05
+ORD00558,2024-09-30,C0216,Returning,West,Headphones,Electronics,1,75.05,0.1
+ORD00559,2025-10-07,C0233,New,North,Smartphone,Electronics,3,372.91,0.0
+ORD00560,2024-05-26,C0147,Returning,East,Smartphone,Electronics,2,426.11,0.05
+ORD00561,2025-09-22,C0033,New,South,Smartphone,Electronics,1,428.58,0.1
+ORD00562,2025-03-04,C0001,New,West,Backpack,Fashion,3,41.06,0.05
+ORD00563,2025-09-26,C0160,VIP,North,Headphones,Electronics,3,75.13,0.05
+ORD00564,2025-01-19,C0126,Returning,West,Desk Lamp,Home,2,33.21,0.15
+ORD00565,2025-01-13,C0136,New,South,Backpack,Fashion,1,45.53,0.15
+ORD00566,2025-10-04,C0065,VIP,East,Backpack,Fashion,1,50.12,0.0
+ORD00567,2025-09-14,C0222,Returning,North,Headphones,Electronics,1,78.46,0.1
+ORD00568,2024-11-17,C0108,New,East,Desk Lamp,Home,2,38.18,0.15
+ORD00569,2025-10-01,C0141,New,East,Headphones,Electronics,2,77.86,0.0
+ORD00570,2024-12-11,C0187,VIP,North,Headphones,Electronics,1,77.16,0.1
+ORD00571,2024-07-26,C0090,Returning,North,Smartphone,Electronics,3,436.03,0.05
+ORD00572,2025-05-10,C0190,Returning,East,Coffee Maker,Home,1,104.67,0.15
+ORD00573,2025-10-20,C0258,New,South,Headphones,Electronics,3,67.37,0.1
+ORD00574,2024-11-18,C0013,New,North,Backpack,Fashion,1,42.45,0.0
+ORD00575,2024-03-15,C0069,Returning,South,Smartphone,Electronics,3,438.05,0.1
+ORD00576,2024-01-28,C0042,Returning,West,Shoes,Fashion,3,74.82,0.0
+ORD00577,2024-08-04,C0067,Returning,South,Desk Lamp,Home,3,30.97,0.1
+ORD00578,2024-09-11,C0019,New,East,Smartphone,Electronics,1,445.33,0.1
+ORD00579,2024-12-19,C0207,Returning,East,Desk Lamp,Home,1,34.49,0.05
+ORD00580,2024-10-01,C0045,Returning,West,Shoes,Fashion,2,91.66,0.15
+ORD00581,2024-07-26,C0143,Returning,East,Watch,Accessories,2,129.74,0.1
+ORD00582,2024-06-08,C0077,New,East,Watch,Accessories,3,111.61,0.05
+ORD00583,2025-11-30,C0061,Returning,East,Backpack,Fashion,3,40.99,0.15
+ORD00584,2024-09-05,C0101,Returning,North,Coffee Maker,Home,2,93.04,0.1
+ORD00585,2025-12-08,C0159,New,East,Shoes,Fashion,3,84.93,0.15
+ORD00586,2025-01-14,C0116,Returning,West,Watch,Accessories,3,134.05,0.2
+ORD00587,2025-10-31,C0138,VIP,East,Headphones,Electronics,2,75.78,0.1
+ORD00588,2025-09-07,C0177,New,North,Smartphone,Electronics,1,420.6,0.05
+ORD00589,2024-10-03,C0007,New,South,Shoes,Fashion,3,75.79,0.0
+ORD00590,2025-04-03,C0212,New,North,Watch,Accessories,3,112.17,0.1
+ORD00591,2024-09-06,C0036,Returning,South,Shoes,Fashion,3,92.87,0.0
+ORD00592,2024-11-04,C0120,Returning,West,Desk Lamp,Home,2,31.76,0.15
+ORD00593,2024-07-24,C0245,VIP,South,Shoes,Fashion,2,80.77,0.1
+ORD00594,2025-01-08,C0020,New,West,Shoes,Fashion,2,89.31,0.05
+ORD00595,2024-08-02,C0148,New,West,Coffee Maker,Home,3,103.22,0.05
+ORD00596,2024-05-11,C0074,New,South,Headphones,Electronics,3,71.53,0.05
+ORD00597,2024-04-12,C0012,Returning,West,Headphones,Electronics,3,79.42,0.0
+ORD00598,2025-04-02,C0258,Returning,South,Watch,Accessories,2,131.96,0.15
+ORD00599,2025-06-29,C0060,New,West,Smartphone,Electronics,3,450.63,0.0
+ORD00600,2024-07-10,C0081,Returning,West,Desk Lamp,Home,1,38.1,0.15
+ORD00601,2025-05-13,C0115,New,West,Headphones,Electronics,1,75.02,0.0
+ORD00602,2024-12-31,C0093,New,East,Headphones,Electronics,1,69.58,0.0
+ORD00603,2025-01-13,C0115,New,South,Coffee Maker,Home,2,97.34,0.1
+ORD00604,2025-09-06,C0190,Returning,South,Desk Lamp,Home,1,36.02,0.0
+ORD00605,2024-10-21,C0238,New,East,Shoes,Fashion,3,92.86,0.1
+ORD00606,2024-05-28,C0123,New,East,Desk Lamp,Home,1,35.83,0.05
+ORD00607,2025-02-19,C0168,New,South,Headphones,Electronics,3,80.48,0.05
+ORD00608,2024-03-24,C0073,New,South,Headphones,Electronics,3,66.93,0.1
+ORD00609,2024-07-18,C0237,New,South,Coffee Maker,Home,1,90.38,0.0
+ORD00610,2025-07-11,C0176,New,West,Laptop,Electronics,1,596.73,0.05
+ORD00611,2024-06-10,C0102,Returning,North,Desk Lamp,Home,1,38.28,0.1
+ORD00612,2024-09-05,C0230,Returning,South,Headphones,Electronics,1,72.84,0.1
+ORD00613,2025-06-24,C0098,Returning,South,Smartphone,Electronics,1,449.3,0.15
+ORD00614,2024-08-05,C0258,Returning,South,Laptop,Electronics,1,687.11,0.0
+ORD00615,2024-03-07,C0158,New,East,Laptop,Electronics,1,626.29,0.2
+ORD00616,2025-05-16,C0062,Returning,West,Backpack,Fashion,1,40.6,0.05
+ORD00617,2024-07-26,C0194,New,West,Laptop,Electronics,1,575.87,0.05
+ORD00618,2024-11-04,C0172,Returning,South,Backpack,Fashion,2,40.26,0.0
+ORD00619,2025-08-19,C0250,Returning,West,Watch,Accessories,2,130.59,0.1
+ORD00620,2025-10-11,C0211,Returning,West,Coffee Maker,Home,3,100.25,0.15
+ORD00621,2024-05-01,C0188,Returning,West,Shoes,Fashion,2,92.16,0.05
+ORD00622,2025-09-17,C0142,VIP,West,Headphones,Electronics,3,78.77,0.1
+ORD00623,2024-11-23,C0058,Returning,South,Shoes,Fashion,2,78.21,0.2
+ORD00624,2025-12-02,C0008,Returning,West,Shoes,Fashion,3,79.11,0.0
+ORD00625,2024-01-11,C0199,New,South,Watch,Accessories,1,112.8,0.15
+ORD00626,2025-09-19,C0165,New,South,Shoes,Fashion,1,84.0,0.1
+ORD00627,2024-12-17,C0040,New,West,Headphones,Electronics,1,82.7,0.0
+ORD00628,2024-10-22,C0217,New,East,Headphones,Electronics,1,67.05,0.1
+ORD00629,2024-06-11,C0105,Returning,East,Backpack,Fashion,2,49.75,0.2
+ORD00630,2024-12-08,C0211,VIP,West,Shoes,Fashion,3,89.17,0.0
+ORD00631,2025-04-27,C0093,VIP,East,Coffee Maker,Home,1,104.87,0.0
+ORD00632,2024-05-22,C0004,New,North,Headphones,Electronics,3,72.28,0.1
+ORD00633,2024-01-07,C0142,Returning,East,Headphones,Electronics,1,76.12,0.1
+ORD00634,2025-04-16,C0020,New,South,Headphones,Electronics,2,66.28,0.0
+ORD00635,2024-07-18,C0161,Returning,West,Headphones,Electronics,1,77.99,0.1
+ORD00636,2025-11-15,C0188,New,South,Headphones,Electronics,2,76.15,0.0
+ORD00637,2025-12-25,C0165,Returning,West,Headphones,Electronics,2,78.34,0.15
+ORD00638,2024-03-19,C0075,New,South,Laptop,Electronics,2,684.78,0.05
+ORD00639,2025-08-10,C0204,Returning,South,Backpack,Fashion,3,44.74,0.1
+ORD00640,2024-07-27,C0198,New,West,Shoes,Fashion,1,88.79,0.0
+ORD00641,2024-09-18,C0011,Returning,West,Backpack,Fashion,3,46.65,0.1
+ORD00642,2024-09-30,C0138,New,South,Watch,Accessories,3,112.4,0.0
+ORD00643,2025-11-16,C0099,Returning,West,Smartphone,Electronics,2,430.47,0.0
+ORD00644,2025-05-06,C0231,New,East,Laptop,Electronics,3,645.31,0.0
+ORD00645,2024-06-10,C0044,Returning,East,Smartphone,Electronics,3,426.43,0.0
+ORD00646,2024-04-12,C0152,Returning,West,Headphones,Electronics,2,68.01,0.0
+ORD00647,2024-05-31,C0093,VIP,East,Desk Lamp,Home,1,30.97,0.05
+ORD00648,2024-12-07,C0151,Returning,West,Shoes,Fashion,3,94.68,0.0
+ORD00649,2025-08-30,C0126,Returning,East,Headphones,Electronics,3,68.56,0.1
+ORD00650,2025-09-05,C0227,New,North,Backpack,Fashion,3,42.96,0.05
+ORD00651,2024-11-09,C0028,Returning,South,Coffee Maker,Home,1,99.67,0.05
+ORD00652,2024-03-11,C0041,Returning,East,Coffee Maker,Home,3,96.07,0.15
+ORD00653,2025-08-17,C0106,Returning,East,Smartphone,Electronics,3,409.51,0.0
+ORD00654,2024-10-09,C0046,VIP,South,Shoes,Fashion,2,79.24,0.15
+ORD00655,2024-02-17,C0026,VIP,North,Shoes,Fashion,1,85.75,0.15
+ORD00656,2025-04-21,C0158,New,South,Backpack,Fashion,2,45.11,0.0
+ORD00657,2024-11-23,C0094,New,North,Backpack,Fashion,2,44.98,0.0
+ORD00658,2025-08-22,C0084,New,North,Backpack,Fashion,1,41.52,0.15
+ORD00659,2025-09-25,C0165,Returning,West,Smartphone,Electronics,3,412.48,0.2
+ORD00660,2024-03-22,C0174,New,North,Backpack,Fashion,1,50.28,0.15
+ORD00661,2024-09-04,C0243,New,South,Headphones,Electronics,1,78.51,0.0
+ORD00662,2024-11-05,C0164,New,West,Headphones,Electronics,2,73.78,0.0
+ORD00663,2025-12-25,C0237,New,North,Headphones,Electronics,2,67.37,0.0
+ORD00664,2025-05-17,C0014,New,East,Backpack,Fashion,2,40.54,0.05
+ORD00665,2024-01-07,C0017,VIP,West,Laptop,Electronics,2,606.34,0.05
+ORD00666,2025-10-06,C0002,New,North,Shoes,Fashion,3,76.45,0.0
+ORD00667,2025-05-03,C0168,New,East,Shoes,Fashion,1,81.73,0.0
+ORD00668,2025-11-21,C0018,New,South,Headphones,Electronics,3,75.69,0.0
+ORD00669,2024-10-25,C0050,New,West,Backpack,Fashion,1,42.45,0.0
+ORD00670,2024-11-06,C0251,Returning,North,Shoes,Fashion,2,79.91,0.05
+ORD00671,2025-10-16,C0191,VIP,West,Headphones,Electronics,1,71.67,0.15
+ORD00672,2024-11-14,C0102,New,East,Backpack,Fashion,2,44.78,0.15
+ORD00673,2025-07-18,C0171,Returning,South,Shoes,Fashion,2,77.33,0.05
+ORD00674,2025-01-24,C0181,VIP,North,Coffee Maker,Home,2,93.69,0.1
+ORD00675,2025-07-02,C0088,Returning,South,Headphones,Electronics,2,70.35,0.0
+ORD00676,2024-11-18,C0171,Returning,West,Backpack,Fashion,3,45.51,0.05
+ORD00677,2024-05-15,C0127,Returning,West,Desk Lamp,Home,1,34.12,0.15
+ORD00678,2025-07-04,C0171,Returning,South,Backpack,Fashion,1,40.88,0.1
+ORD00679,2025-08-19,C0157,New,South,Headphones,Electronics,3,73.07,0.1
+ORD00680,2024-03-11,C0016,Returning,North,Smartphone,Electronics,1,435.04,0.1
+ORD00681,2024-05-02,C0122,VIP,East,Headphones,Electronics,2,79.13,0.0
+ORD00682,2024-08-05,C0125,Returning,North,Backpack,Fashion,2,40.39,0.0
+ORD00683,2025-02-24,C0056,Returning,East,Headphones,Electronics,3,69.95,0.0
+ORD00684,2024-09-01,C0115,New,East,Desk Lamp,Home,3,33.28,0.1
+ORD00685,2024-08-17,C0154,Returning,West,Laptop,Electronics,3,683.07,0.1
+ORD00686,2024-08-18,C0089,New,West,Coffee Maker,Home,1,101.17,0.05
+ORD00687,2025-09-26,C0183,Returning,West,Coffee Maker,Home,2,90.85,0.05
+ORD00688,2025-03-11,C0011,Returning,East,Smartphone,Electronics,3,470.05,0.0
+ORD00689,2025-02-13,C0014,Returning,South,Desk Lamp,Home,3,36.94,0.1
+ORD00690,2024-04-14,C0198,Returning,East,Laptop,Electronics,2,650.48,0.15
+ORD00691,2025-04-08,C0134,New,South,Shoes,Fashion,2,75.48,0.05
+ORD00692,2024-02-13,C0257,Returning,North,Backpack,Fashion,1,44.3,0.05
+ORD00693,2024-08-29,C0107,New,West,Shoes,Fashion,2,86.65,0.0
+ORD00694,2025-05-11,C0137,New,West,Headphones,Electronics,2,75.43,0.0
+ORD00695,2024-04-29,C0104,Returning,East,Headphones,Electronics,2,66.35,0.05
+ORD00696,2025-10-08,C0186,Returning,West,Watch,Accessories,3,134.28,0.0
+ORD00697,2024-09-09,C0048,New,East,Desk Lamp,Home,2,36.29,0.15
+ORD00698,2025-10-06,C0170,New,North,Shoes,Fashion,3,93.54,0.15
+ORD00699,2024-05-01,C0259,Returning,East,Shoes,Fashion,1,76.45,0.1
+ORD00700,2025-10-21,C0175,New,North,Shoes,Fashion,1,77.2,0.15
+ORD00701,2025-05-13,C0008,Returning,East,Coffee Maker,Home,1,86.01,0.1
+ORD00702,2024-06-17,C0199,New,East,Laptop,Electronics,1,642.01,0.0
+ORD00703,2024-02-18,C0022,New,East,Headphones,Electronics,2,76.22,0.0
+ORD00704,2024-05-20,C0195,New,South,Backpack,Fashion,3,41.56,0.0
+ORD00705,2025-08-25,C0251,New,East,Coffee Maker,Home,1,97.35,0.0
+ORD00706,2025-06-28,C0184,New,North,Laptop,Electronics,3,686.24,0.1
+ORD00707,2024-12-21,C0166,Returning,West,Coffee Maker,Home,2,95.84,0.1
+ORD00708,2024-04-08,C0119,New,West,Shoes,Fashion,2,89.45,0.0
+ORD00709,2025-12-14,C0040,Returning,North,Coffee Maker,Home,1,91.36,0.0
+ORD00710,2024-01-12,C0131,New,West,Laptop,Electronics,3,576.76,0.05
+ORD00711,2025-02-27,C0242,Returning,East,Coffee Maker,Home,3,90.06,0.15
+ORD00712,2024-08-21,C0132,Returning,West,Coffee Maker,Home,2,101.68,0.1
+ORD00713,2024-04-03,C0133,VIP,South,Coffee Maker,Home,3,88.42,0.0
+ORD00714,2025-10-17,C0034,New,East,Watch,Accessories,1,105.81,0.05
+ORD00715,2024-01-30,C0151,Returning,West,Headphones,Electronics,3,82.38,0.0
+ORD00716,2024-05-24,C0135,Returning,West,Laptop,Electronics,1,583.69,0.1
+ORD00717,2024-05-31,C0214,Returning,South,Backpack,Fashion,2,45.36,0.1
+ORD00718,2024-05-16,C0102,New,East,Smartphone,Electronics,3,370.83,0.0
+ORD00719,2025-07-18,C0061,Returning,South,Backpack,Fashion,3,45.22,0.1
+ORD00720,2024-07-24,C0006,New,West,Backpack,Fashion,1,49.7,0.1
+ORD00721,2025-03-06,C0213,Returning,North,Shoes,Fashion,3,87.42,0.0
+ORD00722,2024-08-23,C0245,VIP,North,Watch,Accessories,1,129.79,0.15
+ORD00723,2024-08-24,C0068,New,North,Shoes,Fashion,1,91.94,0.0
+ORD00724,2025-08-04,C0178,New,East,Coffee Maker,Home,2,86.51,0.0
+ORD00725,2025-01-27,C0190,Returning,East,Desk Lamp,Home,3,37.23,0.15
+ORD00726,2025-02-11,C0129,Returning,West,Laptop,Electronics,1,674.33,0.0
+ORD00727,2025-09-19,C0185,Returning,North,Smartphone,Electronics,3,418.6,0.1
+ORD00728,2025-11-11,C0101,Returning,South,Desk Lamp,Home,2,37.06,0.0
+ORD00729,2024-11-17,C0106,New,East,Shoes,Fashion,1,80.59,0.0
+ORD00730,2025-11-18,C0189,New,West,Headphones,Electronics,2,79.02,0.0
+ORD00731,2025-12-01,C0028,VIP,West,Smartphone,Electronics,2,392.29,0.05
+ORD00732,2025-01-02,C0140,Returning,North,Headphones,Electronics,1,78.96,0.1
+ORD00733,2024-07-12,C0160,Returning,North,Backpack,Fashion,2,43.48,0.05
+ORD00734,2024-08-31,C0133,New,North,Watch,Accessories,1,128.58,0.1
+ORD00735,2025-07-19,C0097,New,West,Backpack,Fashion,2,49.53,0.05
+ORD00736,2024-12-26,C0164,Returning,South,Laptop,Electronics,2,687.83,0.0
+ORD00737,2025-11-29,C0075,New,South,Laptop,Electronics,2,572.35,0.05
+ORD00738,2025-01-11,C0142,New,North,Headphones,Electronics,2,76.66,0.05
+ORD00739,2024-04-14,C0209,New,West,Laptop,Electronics,1,620.07,0.15
+ORD00740,2025-06-29,C0081,New,South,Shoes,Fashion,2,91.71,0.0
+ORD00741,2024-11-30,C0147,Returning,North,Smartphone,Electronics,1,458.09,0.15
+ORD00742,2025-05-15,C0035,VIP,West,Shoes,Fashion,2,86.12,0.0
+ORD00743,2025-03-18,C0177,Returning,North,Backpack,Fashion,2,45.3,0.0
+ORD00744,2024-08-13,C0094,VIP,South,Coffee Maker,Home,1,93.2,0.05
+ORD00745,2025-05-02,C0260,New,West,Headphones,Electronics,1,68.98,0.1
+ORD00746,2024-03-09,C0244,Returning,South,Headphones,Electronics,3,77.66,0.0
+ORD00747,2024-09-26,C0117,Returning,South,Headphones,Electronics,2,80.91,0.2
+ORD00748,2025-09-27,C0086,New,West,Headphones,Electronics,3,81.56,0.0
+ORD00749,2025-07-13,C0056,New,West,Shoes,Fashion,1,85.51,0.15
+ORD00750,2024-01-05,C0057,Returning,West,Smartphone,Electronics,1,417.87,0.05
+ORD00751,2024-11-22,C0003,New,North,Shoes,Fashion,1,87.41,0.05
+ORD00752,2025-08-03,C0196,Returning,East,Headphones,Electronics,2,79.61,0.0
+ORD00753,2025-09-20,C0168,New,South,Headphones,Electronics,3,68.06,0.0
+ORD00754,2025-03-27,C0250,VIP,West,Headphones,Electronics,3,67.53,0.05
+ORD00755,2024-10-27,C0219,Returning,North,Shoes,Fashion,3,89.57,0.1
+ORD00756,2025-05-08,C0131,New,East,Smartphone,Electronics,3,435.52,0.05
+ORD00757,2024-01-15,C0240,New,North,Coffee Maker,Home,2,86.82,0.05
+ORD00758,2024-10-29,C0184,New,West,Shoes,Fashion,3,82.05,0.0
+ORD00759,2024-04-02,C0062,Returning,North,Smartphone,Electronics,3,376.71,0.1
+ORD00760,2024-09-09,C0104,Returning,North,Watch,Accessories,1,127.77,0.1
+ORD00761,2025-04-18,C0026,Returning,North,Headphones,Electronics,3,70.94,0.15
+ORD00762,2025-12-19,C0131,VIP,South,Laptop,Electronics,3,658.39,0.1
+ORD00763,2025-08-26,C0080,New,West,Smartphone,Electronics,1,455.15,0.0
+ORD00764,2025-09-01,C0246,VIP,West,Laptop,Electronics,2,677.75,0.1
+ORD00765,2025-05-08,C0019,VIP,East,Watch,Accessories,3,120.17,0.15
+ORD00766,2025-09-14,C0105,VIP,North,Shoes,Fashion,1,89.69,0.0
+ORD00767,2025-09-27,C0119,VIP,East,Headphones,Electronics,2,71.97,0.05
+ORD00768,2025-04-15,C0244,New,West,Backpack,Fashion,3,47.16,0.0
+ORD00769,2025-06-08,C0020,Returning,East,Desk Lamp,Home,1,38.06,0.0
+ORD00770,2025-08-15,C0145,Returning,South,Smartphone,Electronics,1,383.31,0.05
+ORD00771,2024-07-26,C0132,Returning,North,Desk Lamp,Home,1,36.16,0.15
+ORD00772,2024-07-21,C0096,Returning,South,Smartphone,Electronics,3,389.27,0.0
+ORD00773,2025-03-31,C0222,Returning,South,Headphones,Electronics,1,77.67,0.0
+ORD00774,2024-05-05,C0005,New,South,Headphones,Electronics,1,69.61,0.0
+ORD00775,2024-09-12,C0196,Returning,South,Desk Lamp,Home,1,38.51,0.0
+ORD00776,2024-05-26,C0173,VIP,South,Coffee Maker,Home,3,86.48,0.0
+ORD00777,2024-10-24,C0076,VIP,East,Headphones,Electronics,3,76.34,0.0
+ORD00778,2024-10-25,C0167,New,West,Laptop,Electronics,2,662.36,0.05
+ORD00779,2024-10-13,C0259,New,North,Headphones,Electronics,3,68.84,0.0
+ORD00780,2024-01-27,C0183,VIP,North,Headphones,Electronics,2,68.0,0.0
+ORD00781,2025-06-08,C0202,New,West,Laptop,Electronics,3,690.57,0.1
+ORD00782,2024-01-18,C0002,New,South,Shoes,Fashion,1,92.27,0.1
+ORD00783,2024-11-06,C0110,Returning,South,Coffee Maker,Home,3,92.72,0.1
+ORD00784,2024-06-22,C0199,New,South,Watch,Accessories,2,133.75,0.05
+ORD00785,2024-07-07,C0115,New,North,Smartphone,Electronics,1,378.31,0.05
+ORD00786,2024-12-09,C0115,New,East,Headphones,Electronics,3,77.01,0.15
+ORD00787,2025-09-13,C0109,Returning,South,Backpack,Fashion,2,45.07,0.0
+ORD00788,2025-06-29,C0185,New,West,Backpack,Fashion,1,40.36,0.0
+ORD00789,2024-02-13,C0033,New,South,Smartphone,Electronics,2,401.5,0.15
+ORD00790,2025-10-08,C0091,Returning,North,Watch,Accessories,3,125.24,0.0
+ORD00791,2025-03-06,C0144,New,North,Headphones,Electronics,1,80.02,0.0
+ORD00792,2025-01-19,C0240,Returning,North,Backpack,Fashion,2,48.98,0.0
+ORD00793,2024-01-22,C0124,VIP,South,Shoes,Fashion,2,93.65,0.05
+ORD00794,2024-10-23,C0126,Returning,West,Desk Lamp,Home,1,35.01,0.05
+ORD00795,2024-04-28,C0192,Returning,North,Headphones,Electronics,2,77.86,0.1
+ORD00796,2024-02-02,C0247,New,North,Smartphone,Electronics,2,370.04,0.05
+ORD00797,2024-12-23,C0144,VIP,South,Laptop,Electronics,2,615.0,0.1
+ORD00798,2025-11-05,C0043,Returning,South,Backpack,Fashion,3,50.04,0.15
+ORD00799,2024-09-13,C0197,VIP,South,Backpack,Fashion,1,44.9,0.0
+ORD00800,2025-01-02,C0177,Returning,West,Headphones,Electronics,1,69.38,0.05
+ORD00801,2025-02-18,C0123,Returning,West,Headphones,Electronics,2,66.83,0.05
+ORD00802,2024-02-28,C0047,Returning,East,Backpack,Fashion,2,44.31,0.1
+ORD00803,2025-09-24,C0058,Returning,North,Desk Lamp,Home,2,34.4,0.0
+ORD00804,2025-12-31,C0124,Returning,East,Shoes,Fashion,2,89.38,0.0
+ORD00805,2025-12-17,C0219,VIP,West,Smartphone,Electronics,2,387.64,0.05
+ORD00806,2024-05-15,C0046,Returning,South,Smartphone,Electronics,2,438.37,0.1
+ORD00807,2025-10-09,C0004,Returning,West,Laptop,Electronics,1,591.18,0.0
+ORD00808,2025-04-17,C0154,Returning,North,Shoes,Fashion,1,82.85,0.0
+ORD00809,2024-11-09,C0020,New,West,Watch,Accessories,1,111.41,0.1
+ORD00810,2025-09-23,C0160,New,North,Desk Lamp,Home,1,34.69,0.1
+ORD00811,2025-08-13,C0224,New,East,Coffee Maker,Home,2,89.79,0.1
+ORD00812,2025-03-14,C0091,New,South,Headphones,Electronics,1,73.97,0.1
+ORD00813,2025-01-16,C0207,Returning,North,Backpack,Fashion,3,45.21,0.1
+ORD00814,2024-08-23,C0198,New,East,Smartphone,Electronics,2,384.69,0.1
+ORD00815,2025-05-27,C0220,VIP,South,Coffee Maker,Home,3,86.09,0.1
+ORD00816,2024-08-23,C0177,Returning,East,Smartphone,Electronics,1,414.16,0.0
+ORD00817,2024-02-11,C0186,New,South,Shoes,Fashion,1,92.93,0.1
+ORD00818,2025-10-12,C0089,New,West,Coffee Maker,Home,1,99.79,0.1
+ORD00819,2024-07-01,C0011,VIP,South,Headphones,Electronics,3,68.17,0.05
+ORD00820,2025-09-29,C0153,Returning,West,Coffee Maker,Home,1,100.67,0.1
+ORD00821,2025-12-24,C0172,New,South,Headphones,Electronics,2,70.96,0.15
+ORD00822,2025-09-12,C0138,Returning,West,Shoes,Fashion,1,89.42,0.0
+ORD00823,2025-04-28,C0203,Returning,South,Headphones,Electronics,3,77.36,0.0
+ORD00824,2025-12-19,C0064,VIP,East,Headphones,Electronics,2,81.45,0.0
+ORD00825,2025-11-13,C0209,Returning,East,Coffee Maker,Home,2,97.17,0.1
+ORD00826,2025-02-28,C0163,New,North,Watch,Accessories,1,112.45,0.2
+ORD00827,2024-11-12,C0058,New,North,Headphones,Electronics,3,72.5,0.1
+ORD00828,2024-02-16,C0004,New,South,Headphones,Electronics,2,70.24,0.0
+ORD00829,2025-02-28,C0044,VIP,South,Backpack,Fashion,1,46.37,0.0
+ORD00830,2025-11-02,C0200,VIP,West,Smartphone,Electronics,2,416.48,0.0
+ORD00831,2024-03-19,C0064,New,South,Headphones,Electronics,3,71.59,0.0
+ORD00832,2025-03-16,C0119,VIP,North,Headphones,Electronics,2,82.55,0.0
+ORD00833,2024-07-14,C0239,Returning,North,Smartphone,Electronics,3,429.63,0.0
+ORD00834,2025-12-29,C0068,New,West,Backpack,Fashion,2,41.96,0.1
+ORD00835,2025-11-17,C0219,Returning,East,Shoes,Fashion,1,90.59,0.1
+ORD00836,2024-05-28,C0197,New,North,Shoes,Fashion,1,78.97,0.1
+ORD00837,2025-09-18,C0155,Returning,West,Shoes,Fashion,2,87.06,0.05
+ORD00838,2025-01-26,C0206,New,South,Backpack,Fashion,3,46.46,0.1
+ORD00839,2025-06-17,C0018,Returning,North,Laptop,Electronics,2,573.16,0.15
+ORD00840,2024-08-13,C0147,Returning,West,Headphones,Electronics,2,82.12,0.0
+ORD00841,2024-04-04,C0110,VIP,North,Headphones,Electronics,1,71.69,0.05
+ORD00842,2025-03-13,C0210,Returning,North,Coffee Maker,Home,1,87.23,0.2
+ORD00843,2024-12-23,C0015,Returning,East,Headphones,Electronics,2,80.7,0.0
+ORD00844,2025-12-16,C0236,New,South,Laptop,Electronics,2,598.3,0.0
+ORD00845,2024-06-03,C0101,Returning,South,Shoes,Fashion,3,87.52,0.05
+ORD00846,2024-10-02,C0156,New,West,Smartphone,Electronics,1,415.24,0.05
+ORD00847,2024-10-18,C0219,Returning,North,Headphones,Electronics,2,72.3,0.1
+ORD00848,2024-11-13,C0135,Returning,West,Laptop,Electronics,2,717.56,0.05
+ORD00849,2025-07-01,C0218,New,South,Smartphone,Electronics,3,411.15,0.1
+ORD00850,2024-03-26,C0158,VIP,West,Shoes,Fashion,3,88.86,0.1
+ORD00851,2024-06-18,C0194,Returning,West,Smartphone,Electronics,2,371.9,0.1
+ORD00852,2025-09-19,C0091,Returning,North,Smartphone,Electronics,1,421.01,0.15
+ORD00853,2025-07-02,C0047,Returning,East,Desk Lamp,Home,3,31.78,0.15
+ORD00854,2025-11-24,C0028,Returning,South,Shoes,Fashion,1,87.5,0.0
+ORD00855,2025-08-05,C0203,VIP,West,Laptop,Electronics,2,640.56,0.0
+ORD00856,2024-05-11,C0094,Returning,West,Headphones,Electronics,1,69.95,0.05
+ORD00857,2025-01-18,C0186,Returning,East,Laptop,Electronics,1,607.47,0.15
+ORD00858,2025-02-14,C0021,Returning,West,Desk Lamp,Home,1,33.58,0.15
+ORD00859,2025-03-02,C0256,New,South,Headphones,Electronics,3,77.85,0.0
+ORD00860,2024-03-15,C0081,New,South,Laptop,Electronics,1,622.66,0.1
+ORD00861,2025-12-16,C0160,Returning,East,Desk Lamp,Home,3,31.86,0.05
+ORD00862,2025-01-01,C0167,Returning,East,Watch,Accessories,2,109.18,0.0
+ORD00863,2025-06-01,C0065,New,North,Laptop,Electronics,3,599.21,0.0
+ORD00864,2024-01-13,C0154,Returning,North,Shoes,Fashion,2,88.22,0.05
+ORD00865,2024-09-06,C0118,Returning,West,Coffee Maker,Home,1,84.12,0.05
+ORD00866,2025-06-28,C0031,VIP,West,Backpack,Fashion,2,40.92,0.1
+ORD00867,2025-05-05,C0259,New,South,Smartphone,Electronics,2,445.53,0.05
+ORD00868,2025-09-01,C0256,VIP,North,Shoes,Fashion,1,78.27,0.0
+ORD00869,2024-04-23,C0037,VIP,West,Laptop,Electronics,1,642.39,0.0
+ORD00870,2024-08-21,C0088,New,South,Shoes,Fashion,2,82.45,0.0
+ORD00871,2024-12-28,C0112,Returning,South,Shoes,Fashion,1,76.81,0.0
+ORD00872,2025-11-14,C0254,VIP,West,Laptop,Electronics,1,602.1,0.0
+ORD00873,2024-05-30,C0190,New,North,Smartphone,Electronics,2,441.42,0.1
+ORD00874,2025-05-29,C0029,New,South,Shoes,Fashion,2,77.63,0.0
+ORD00875,2025-12-22,C0143,Returning,North,Backpack,Fashion,2,45.1,0.0
+ORD00876,2024-03-08,C0116,VIP,West,Laptop,Electronics,2,612.27,0.15
+ORD00877,2025-12-29,C0258,Returning,East,Shoes,Fashion,2,83.5,0.0
+ORD00878,2024-10-20,C0191,VIP,South,Coffee Maker,Home,1,92.0,0.0
+ORD00879,2024-04-03,C0155,VIP,West,Shoes,Fashion,3,94.31,0.15
+ORD00880,2024-10-27,C0194,Returning,North,Watch,Accessories,2,122.23,0.1
+ORD00881,2025-07-10,C0247,New,North,Smartphone,Electronics,3,469.01,0.05
+ORD00882,2024-05-10,C0193,Returning,South,Shoes,Fashion,3,81.07,0.1
+ORD00883,2025-01-31,C0074,New,West,Backpack,Fashion,3,47.83,0.1
+ORD00884,2024-08-19,C0196,New,East,Laptop,Electronics,1,658.43,0.1
+ORD00885,2024-04-29,C0251,New,North,Backpack,Fashion,1,50.39,0.0
+ORD00886,2024-10-04,C0181,New,South,Headphones,Electronics,2,72.25,0.1
+ORD00887,2025-01-30,C0129,Returning,North,Desk Lamp,Home,1,34.22,0.0
+ORD00888,2025-09-14,C0240,VIP,East,Laptop,Electronics,3,594.66,0.0
+ORD00889,2025-07-16,C0074,New,North,Smartphone,Electronics,2,446.8,0.1
+ORD00890,2024-10-22,C0071,New,West,Watch,Accessories,2,125.62,0.1
+ORD00891,2025-10-01,C0221,New,South,Laptop,Electronics,2,707.52,0.1
+ORD00892,2025-05-25,C0124,Returning,West,Watch,Accessories,3,124.79,0.0
+ORD00893,2025-01-22,C0164,Returning,East,Backpack,Fashion,2,49.37,0.15
+ORD00894,2025-04-21,C0221,VIP,North,Coffee Maker,Home,2,98.3,0.0
+ORD00895,2024-12-17,C0012,New,West,Desk Lamp,Home,3,34.39,0.1
+ORD00896,2025-03-11,C0018,Returning,East,Desk Lamp,Home,1,31.05,0.1
+ORD00897,2024-08-05,C0053,Returning,North,Watch,Accessories,1,111.83,0.15
+ORD00898,2025-10-21,C0173,New,North,Headphones,Electronics,3,70.28,0.1
+ORD00899,2024-10-21,C0215,Returning,West,Desk Lamp,Home,2,35.52,0.05
+ORD00900,2024-03-28,C0098,New,East,Smartphone,Electronics,2,401.07,0.0
+ORD00901,2025-01-12,C0032,Returning,East,Headphones,Electronics,3,72.92,0.0
+ORD00902,2025-01-04,C0234,Returning,South,Headphones,Electronics,2,70.08,0.15
+ORD00903,2025-05-17,C0087,VIP,North,Headphones,Electronics,1,79.09,0.05
+ORD00904,2024-11-29,C0199,New,West,Smartphone,Electronics,1,408.39,0.05
+ORD00905,2025-11-05,C0169,Returning,West,Backpack,Fashion,3,49.87,0.15
+ORD00906,2024-01-18,C0096,New,East,Shoes,Fashion,2,88.22,0.05
+ORD00907,2025-01-05,C0020,Returning,North,Headphones,Electronics,3,82.99,0.0
+ORD00908,2024-04-26,C0064,New,West,Watch,Accessories,3,133.26,0.0
+ORD00909,2025-06-21,C0134,New,East,Shoes,Fashion,2,74.92,0.1
+ORD00910,2025-11-30,C0113,New,North,Shoes,Fashion,3,78.44,0.1
+ORD00911,2025-04-13,C0077,Returning,North,Headphones,Electronics,3,67.91,0.1
+ORD00912,2024-04-14,C0097,New,East,Headphones,Electronics,3,75.33,0.0
+ORD00913,2025-03-17,C0240,Returning,North,Headphones,Electronics,3,78.29,0.0
+ORD00914,2025-01-19,C0103,New,South,Desk Lamp,Home,2,31.02,0.0
+ORD00915,2024-01-23,C0163,Returning,South,Desk Lamp,Home,3,38.2,0.0
+ORD00916,2025-01-01,C0120,New,West,Backpack,Fashion,1,42.16,0.0
+ORD00917,2025-10-31,C0221,Returning,North,Smartphone,Electronics,3,371.97,0.0
+ORD00918,2025-03-23,C0009,Returning,North,Backpack,Fashion,1,49.05,0.05
+ORD00919,2025-09-29,C0023,New,South,Backpack,Fashion,3,40.69,0.05
+ORD00920,2024-09-17,C0116,Returning,North,Desk Lamp,Home,1,32.28,0.0
+ORD00921,2025-04-08,C0014,VIP,South,Headphones,Electronics,2,73.73,0.1
+ORD00922,2025-11-11,C0190,Returning,South,Headphones,Electronics,1,83.18,0.15
+ORD00923,2025-08-18,C0118,Returning,South,Smartphone,Electronics,2,454.23,0.1
+ORD00924,2024-12-16,C0004,Returning,East,Laptop,Electronics,2,722.04,0.05
+ORD00925,2024-01-30,C0200,Returning,East,Smartphone,Electronics,2,467.53,0.1
+ORD00926,2025-10-11,C0060,VIP,East,Laptop,Electronics,1,626.64,0.0
+ORD00927,2025-09-28,C0068,New,West,Smartphone,Electronics,1,437.17,0.0
+ORD00928,2025-04-04,C0161,New,East,Headphones,Electronics,1,82.79,0.0
+ORD00929,2025-06-22,C0179,VIP,East,Coffee Maker,Home,1,86.98,0.0
+ORD00930,2025-09-12,C0061,Returning,West,Headphones,Electronics,1,83.68,0.1
+ORD00931,2024-12-08,C0193,VIP,East,Smartphone,Electronics,3,402.29,0.1
+ORD00932,2024-05-31,C0107,Returning,South,Smartphone,Electronics,2,418.94,0.1
+ORD00933,2024-07-21,C0177,Returning,West,Laptop,Electronics,2,660.9,0.1
+ORD00934,2024-05-11,C0076,VIP,West,Shoes,Fashion,2,85.65,0.0
+ORD00935,2025-01-24,C0144,Returning,South,Shoes,Fashion,2,75.97,0.1
+ORD00936,2025-03-18,C0114,New,East,Watch,Accessories,1,113.86,0.1
+ORD00937,2024-04-19,C0165,New,South,Coffee Maker,Home,2,97.41,0.0
+ORD00938,2025-02-02,C0089,Returning,East,Backpack,Fashion,2,39.71,0.1
+ORD00939,2024-02-29,C0254,New,South,Smartphone,Electronics,1,412.06,0.0
+ORD00940,2025-09-18,C0128,Returning,North,Backpack,Fashion,1,42.44,0.1
+ORD00941,2024-05-03,C0070,New,East,Watch,Accessories,2,128.18,0.05
+ORD00942,2025-07-16,C0257,Returning,West,Laptop,Electronics,2,639.8,0.0
+ORD00943,2025-06-20,C0184,Returning,West,Smartphone,Electronics,2,398.71,0.0
+ORD00944,2024-04-26,C0076,New,East,Watch,Accessories,1,117.65,0.0
+ORD00945,2024-02-03,C0092,Returning,East,Backpack,Fashion,1,42.38,0.15
+ORD00946,2025-12-09,C0060,VIP,East,Coffee Maker,Home,2,91.85,0.05
+ORD00947,2025-02-28,C0219,New,West,Shoes,Fashion,1,90.19,0.05
+ORD00948,2025-09-23,C0198,New,North,Backpack,Fashion,1,44.14,0.0
+ORD00949,2025-12-05,C0063,VIP,East,Coffee Maker,Home,3,96.04,0.0
+ORD00950,2024-04-30,C0174,New,West,Smartphone,Electronics,3,382.09,0.15
+ORD00951,2024-09-09,C0173,Returning,East,Laptop,Electronics,3,581.87,0.1
+ORD00952,2025-08-13,C0142,Returning,West,Coffee Maker,Home,3,84.91,0.1
+ORD00953,2024-08-22,C0134,VIP,West,Backpack,Fashion,3,40.72,0.0
+ORD00954,2024-04-04,C0081,VIP,North,Headphones,Electronics,1,79.74,0.0
+ORD00955,2025-12-29,C0108,New,West,Coffee Maker,Home,3,98.43,0.0
+ORD00956,2024-04-21,C0196,VIP,North,Coffee Maker,Home,1,99.12,0.15
+ORD00957,2025-10-26,C0062,Returning,East,Backpack,Fashion,2,49.47,0.05
+ORD00958,2025-09-23,C0001,VIP,North,Coffee Maker,Home,3,99.11,0.0
+ORD00959,2024-10-26,C0077,Returning,West,Desk Lamp,Home,3,31.11,0.05
+ORD00960,2024-05-22,C0113,New,North,Backpack,Fashion,1,41.14,0.05
+ORD00961,2025-05-13,C0214,Returning,South,Desk Lamp,Home,1,37.06,0.15
+ORD00962,2025-11-21,C0212,VIP,West,Backpack,Fashion,2,43.4,0.1
+ORD00963,2025-09-07,C0180,Returning,East,Shoes,Fashion,1,79.36,0.0
+ORD00964,2024-09-22,C0048,VIP,South,Laptop,Electronics,3,727.3,0.2
+ORD00965,2025-01-14,C0205,Returning,West,Watch,Accessories,1,130.92,0.15
+ORD00966,2025-07-08,C0234,Returning,West,Backpack,Fashion,3,41.03,0.0
+ORD00967,2025-04-27,C0232,Returning,South,Desk Lamp,Home,2,36.34,0.05
+ORD00968,2025-05-15,C0229,Returning,East,Shoes,Fashion,3,85.18,0.1
+ORD00969,2024-09-25,C0168,Returning,East,Watch,Accessories,1,120.4,0.0
+ORD00970,2024-12-25,C0087,Returning,South,Watch,Accessories,2,114.25,0.0
+ORD00971,2025-01-03,C0118,New,South,Coffee Maker,Home,3,100.04,0.0
+ORD00972,2024-12-12,C0102,New,East,Headphones,Electronics,3,75.46,0.1
+ORD00973,2025-08-24,C0237,Returning,West,Backpack,Fashion,1,45.53,0.0
+ORD00974,2025-10-08,C0160,Returning,South,Headphones,Electronics,2,72.79,0.0
+ORD00975,2024-04-19,C0184,Returning,North,Coffee Maker,Home,2,105.06,0.0
+ORD00976,2025-05-12,C0111,Returning,North,Coffee Maker,Home,3,84.14,0.0
+ORD00977,2025-09-07,C0123,New,East,Shoes,Fashion,2,86.11,0.0
+ORD00978,2024-07-29,C0097,Returning,West,Watch,Accessories,2,124.98,0.0
+ORD00979,2024-03-31,C0150,New,North,Headphones,Electronics,1,77.47,0.0
+ORD00980,2024-02-26,C0006,New,East,Shoes,Fashion,1,87.19,0.0
+ORD00981,2024-05-29,C0093,New,South,Headphones,Electronics,1,80.13,0.2
+ORD00982,2024-10-10,C0031,Returning,West,Headphones,Electronics,1,81.17,0.0
+ORD00983,2024-08-23,C0078,Returning,North,Coffee Maker,Home,2,84.23,0.1
+ORD00984,2024-11-23,C0183,Returning,North,Laptop,Electronics,2,701.99,0.0
+ORD00985,2025-08-25,C0151,New,South,Coffee Maker,Home,2,98.09,0.1
+ORD00986,2025-06-09,C0163,Returning,South,Headphones,Electronics,3,75.52,0.0
+ORD00987,2025-04-17,C0139,New,South,Watch,Accessories,3,130.62,0.0
+ORD00988,2024-04-11,C0131,Returning,West,Smartphone,Electronics,3,426.2,0.0
+ORD00989,2025-04-15,C0223,New,South,Laptop,Electronics,3,726.82,0.0
+ORD00990,2024-03-10,C0166,Returning,East,Shoes,Fashion,1,79.69,0.05
+ORD00991,2024-06-15,C0232,New,North,Backpack,Fashion,3,41.2,0.15
+ORD00992,2024-05-02,C0237,Returning,South,Backpack,Fashion,1,43.58,0.1
+ORD00993,2025-01-05,C0209,New,East,Laptop,Electronics,2,639.12,0.1
+ORD00994,2024-11-04,C0256,New,South,Smartphone,Electronics,3,371.06,0.0
+ORD00995,2025-12-09,C0091,Returning,East,Headphones,Electronics,3,79.91,0.0
+ORD00996,2024-08-05,C0047,New,West,Laptop,Electronics,2,655.53,0.2
+ORD00997,2025-05-10,C0236,Returning,East,Smartphone,Electronics,3,385.76,0.1
+ORD00998,2024-07-03,C0149,New,North,Smartphone,Electronics,3,436.84,0.05
+ORD00999,2025-01-25,C0178,VIP,West,Shoes,Fashion,3,77.01,0.1
+ORD01000,2025-12-16,C0017,Returning,West,Smartphone,Electronics,2,428.13,0.15
+ORD01001,2025-01-06,C0133,Returning,North,Headphones,Electronics,2,76.25,0.0
+ORD01002,2025-03-26,C0101,Returning,West,Coffee Maker,Home,2,101.45,0.15
+ORD01003,2025-11-03,C0258,Returning,North,Backpack,Fashion,1,40.9,0.0
+ORD01004,2025-01-10,C0191,VIP,North,Desk Lamp,Home,3,39.02,0.15
+ORD01005,2024-04-03,C0148,New,West,Coffee Maker,Home,3,87.06,0.0
+ORD01006,2024-11-05,C0238,VIP,West,Shoes,Fashion,2,77.34,0.0
+ORD01007,2024-12-03,C0106,New,South,Smartphone,Electronics,3,391.79,0.05
+ORD01008,2025-07-02,C0216,New,South,Desk Lamp,Home,3,35.24,0.05
+ORD01009,2024-08-19,C0015,New,West,Shoes,Fashion,1,83.61,0.05
+ORD01010,2024-07-11,C0062,VIP,West,Laptop,Electronics,1,592.93,0.1
+ORD01011,2025-06-25,C0216,VIP,South,Smartphone,Electronics,2,385.18,0.05
+ORD01012,2024-08-13,C0087,New,West,Headphones,Electronics,2,71.2,0.0
+ORD01013,2024-11-05,C0184,New,East,Headphones,Electronics,1,80.6,0.05
+ORD01014,2025-10-11,C0031,New,East,Coffee Maker,Home,1,87.98,0.0
+ORD01015,2025-11-19,C0222,Returning,South,Coffee Maker,Home,1,94.81,0.0
+ORD01016,2025-05-14,C0046,New,West,Headphones,Electronics,1,77.09,0.1
+ORD01017,2024-11-09,C0140,New,East,Shoes,Fashion,1,87.82,0.0
+ORD01018,2025-02-04,C0062,New,West,Coffee Maker,Home,3,93.4,0.2
+ORD01019,2024-02-01,C0125,VIP,South,Backpack,Fashion,2,40.52,0.05
+ORD01020,2025-02-12,C0139,New,West,Watch,Accessories,2,116.74,0.0
+ORD01021,2024-06-17,C0257,New,North,Smartphone,Electronics,1,438.84,0.0
+ORD01022,2025-01-06,C0027,Returning,South,Laptop,Electronics,1,655.43,0.0
+ORD01023,2024-08-15,C0072,New,West,Headphones,Electronics,3,71.93,0.0
+ORD01024,2025-09-26,C0204,Returning,North,Shoes,Fashion,1,78.66,0.0
+ORD01025,2024-07-13,C0191,Returning,West,Backpack,Fashion,2,47.95,0.0
+ORD01026,2025-07-14,C0220,New,South,Watch,Accessories,3,115.92,0.0
+ORD01027,2025-02-04,C0040,Returning,East,Laptop,Electronics,2,572.62,0.15
+ORD01028,2025-11-04,C0167,Returning,East,Shoes,Fashion,2,92.99,0.1
+ORD01029,2025-12-09,C0147,Returning,South,Backpack,Fashion,2,50.19,0.05
+ORD01030,2025-07-26,C0253,Returning,South,Desk Lamp,Home,2,36.74,0.05
+ORD01031,2024-01-17,C0179,Returning,North,Shoes,Fashion,1,91.35,0.1
+ORD01032,2024-01-16,C0013,New,West,Headphones,Electronics,3,77.21,0.1
+ORD01033,2025-10-04,C0124,New,West,Shoes,Fashion,1,75.7,0.05
+ORD01034,2025-12-16,C0081,New,East,Desk Lamp,Home,2,35.05,0.05
+ORD01035,2024-07-29,C0241,Returning,North,Backpack,Fashion,1,43.87,0.0
+ORD01036,2025-01-15,C0235,New,North,Watch,Accessories,1,116.6,0.1
+ORD01037,2025-05-01,C0106,New,South,Backpack,Fashion,2,41.71,0.05
+ORD01038,2024-07-20,C0223,New,South,Headphones,Electronics,2,75.18,0.0
+ORD01039,2024-06-15,C0251,New,West,Shoes,Fashion,2,93.32,0.05
+ORD01040,2024-11-16,C0023,Returning,West,Laptop,Electronics,2,637.64,0.1
+ORD01041,2025-12-06,C0038,New,North,Headphones,Electronics,2,66.67,0.1
+ORD01042,2024-07-05,C0046,New,West,Desk Lamp,Home,3,35.98,0.05
+ORD01043,2024-12-05,C0257,New,East,Smartphone,Electronics,2,461.6,0.15
+ORD01044,2025-11-25,C0172,Returning,North,Headphones,Electronics,2,81.93,0.0
+ORD01045,2025-06-10,C0123,New,North,Coffee Maker,Home,2,85.3,0.15
+ORD01046,2025-08-18,C0019,Returning,North,Headphones,Electronics,2,76.69,0.0
+ORD01047,2025-04-29,C0102,New,West,Backpack,Fashion,1,47.7,0.0
+ORD01048,2025-07-07,C0203,VIP,East,Laptop,Electronics,2,702.83,0.1
+ORD01049,2024-07-15,C0223,VIP,West,Coffee Maker,Home,2,100.01,0.15
+ORD01050,2025-04-15,C0199,VIP,South,Watch,Accessories,1,128.77,0.1
+ORD01051,2025-08-20,C0089,New,East,Shoes,Fashion,1,85.44,0.0
+ORD01052,2024-02-26,C0224,Returning,North,Coffee Maker,Home,3,91.57,0.1
+ORD01053,2024-01-31,C0018,Returning,East,Headphones,Electronics,3,78.45,0.05
+ORD01054,2025-10-05,C0192,New,West,Backpack,Fashion,2,42.09,0.05
+ORD01055,2025-03-20,C0068,New,South,Headphones,Electronics,2,81.24,0.1
+ORD01056,2024-11-25,C0220,New,East,Desk Lamp,Home,2,35.08,0.05
+ORD01057,2024-07-12,C0138,VIP,West,Smartphone,Electronics,2,384.81,0.1
+ORD01058,2024-03-08,C0252,Returning,West,Shoes,Fashion,3,80.59,0.1
+ORD01059,2025-01-02,C0027,Returning,West,Backpack,Fashion,2,47.94,0.15
+ORD01060,2025-07-25,C0027,Returning,East,Shoes,Fashion,1,81.49,0.15
+ORD01061,2025-02-17,C0246,New,West,Backpack,Fashion,2,45.22,0.0
+ORD01062,2025-04-02,C0120,New,West,Headphones,Electronics,2,75.96,0.1
+ORD01063,2024-08-16,C0095,VIP,South,Watch,Accessories,3,113.79,0.0
+ORD01064,2024-07-03,C0095,Returning,East,Shoes,Fashion,1,89.2,0.15
+ORD01065,2025-03-23,C0240,New,West,Coffee Maker,Home,1,89.89,0.0
+ORD01066,2024-11-02,C0099,Returning,East,Backpack,Fashion,1,43.04,0.0
+ORD01067,2024-12-02,C0229,New,North,Headphones,Electronics,3,76.02,0.15
+ORD01068,2024-03-19,C0166,New,West,Shoes,Fashion,1,78.77,0.1
+ORD01069,2024-11-29,C0137,VIP,South,Headphones,Electronics,2,66.32,0.1
+ORD01070,2025-01-15,C0032,Returning,West,Headphones,Electronics,2,74.1,0.0
+ORD01071,2024-03-27,C0068,New,North,Shoes,Fashion,2,88.46,0.1
+ORD01072,2024-07-26,C0241,Returning,South,Smartphone,Electronics,1,416.64,0.0
+ORD01073,2024-08-19,C0032,New,East,Desk Lamp,Home,1,35.83,0.05
+ORD01074,2025-09-29,C0164,Returning,West,Shoes,Fashion,3,84.9,0.15
+ORD01075,2025-09-15,C0003,Returning,East,Headphones,Electronics,1,78.42,0.05
+ORD01076,2024-03-23,C0069,Returning,East,Smartphone,Electronics,1,419.08,0.0
+ORD01077,2025-06-22,C0240,Returning,North,Watch,Accessories,2,120.3,0.1
+ORD01078,2024-08-30,C0094,Returning,North,Headphones,Electronics,3,76.01,0.15
+ORD01079,2025-03-28,C0199,Returning,West,Coffee Maker,Home,3,92.75,0.1
+ORD01080,2025-02-24,C0126,New,North,Laptop,Electronics,1,695.29,0.05
+ORD01081,2025-05-22,C0002,VIP,West,Shoes,Fashion,3,92.52,0.1
+ORD01082,2025-10-26,C0095,Returning,South,Backpack,Fashion,1,39.82,0.2
+ORD01083,2024-08-30,C0171,Returning,South,Headphones,Electronics,3,81.26,0.0
+ORD01084,2024-05-14,C0069,VIP,East,Backpack,Fashion,2,49.48,0.0
+ORD01085,2025-11-02,C0177,Returning,East,Laptop,Electronics,3,719.08,0.0
+ORD01086,2025-07-09,C0054,Returning,North,Headphones,Electronics,3,69.23,0.1
+ORD01087,2025-04-10,C0017,Returning,West,Backpack,Fashion,3,41.87,0.0
+ORD01088,2024-09-17,C0050,New,South,Headphones,Electronics,1,72.16,0.2
+ORD01089,2024-01-10,C0080,New,East,Laptop,Electronics,2,614.75,0.2
+ORD01090,2025-01-01,C0009,Returning,East,Headphones,Electronics,2,68.21,0.1
+ORD01091,2024-07-18,C0174,Returning,South,Headphones,Electronics,3,82.61,0.05
+ORD01092,2025-12-05,C0077,New,West,Shoes,Fashion,1,89.52,0.0
+ORD01093,2024-03-02,C0114,New,West,Laptop,Electronics,3,596.95,0.05
+ORD01094,2025-03-02,C0029,VIP,North,Headphones,Electronics,3,74.15,0.05
+ORD01095,2025-03-13,C0162,VIP,East,Backpack,Fashion,2,45.81,0.05
+ORD01096,2024-08-03,C0094,Returning,South,Shoes,Fashion,3,87.96,0.1
+ORD01097,2024-05-24,C0092,Returning,West,Watch,Accessories,2,133.5,0.2
+ORD01098,2025-03-22,C0147,VIP,North,Headphones,Electronics,3,74.62,0.0
+ORD01099,2025-09-13,C0106,Returning,South,Shoes,Fashion,3,79.98,0.1
+ORD01100,2025-12-22,C0105,New,North,Smartphone,Electronics,3,394.24,0.0
+ORD01101,2025-02-06,C0215,New,East,Headphones,Electronics,1,70.89,0.0
+ORD01102,2025-03-21,C0130,New,East,Headphones,Electronics,3,67.95,0.0
+ORD01103,2024-11-06,C0079,VIP,South,Headphones,Electronics,2,83.74,0.0
+ORD01104,2025-11-18,C0065,Returning,North,Headphones,Electronics,1,80.55,0.0
+ORD01105,2025-03-27,C0097,Returning,North,Desk Lamp,Home,1,36.19,0.1
+ORD01106,2025-04-29,C0059,New,West,Laptop,Electronics,3,709.41,0.1
+ORD01107,2024-12-24,C0170,Returning,North,Watch,Accessories,1,128.46,0.05
+ORD01108,2025-03-10,C0004,New,North,Smartphone,Electronics,1,432.93,0.0
+ORD01109,2025-11-17,C0164,Returning,East,Smartphone,Electronics,3,436.19,0.2
+ORD01110,2024-07-31,C0141,Returning,West,Smartphone,Electronics,2,430.06,0.2
+ORD01111,2024-11-02,C0244,Returning,South,Coffee Maker,Home,1,86.7,0.15
+ORD01112,2025-07-31,C0003,New,South,Shoes,Fashion,3,78.72,0.15
+ORD01113,2025-04-11,C0089,VIP,South,Shoes,Fashion,2,88.73,0.0
+ORD01114,2025-04-19,C0129,Returning,East,Shoes,Fashion,1,88.27,0.15
+ORD01115,2025-01-31,C0092,Returning,East,Smartphone,Electronics,1,464.57,0.15
+ORD01116,2025-03-06,C0096,New,South,Laptop,Electronics,2,711.21,0.15
+ORD01117,2025-06-15,C0238,Returning,North,Headphones,Electronics,2,78.99,0.1
+ORD01118,2024-12-17,C0114,Returning,North,Headphones,Electronics,3,74.25,0.05
+ORD01119,2025-03-02,C0230,Returning,South,Headphones,Electronics,2,68.79,0.15
+ORD01120,2024-01-29,C0137,Returning,East,Coffee Maker,Home,2,100.47,0.15
+ORD01121,2025-09-06,C0085,New,South,Smartphone,Electronics,2,411.77,0.0
+ORD01122,2024-08-22,C0173,Returning,West,Headphones,Electronics,1,79.53,0.1
+ORD01123,2025-07-10,C0037,Returning,North,Watch,Accessories,3,108.43,0.2
+ORD01124,2024-06-09,C0080,New,North,Smartphone,Electronics,3,429.94,0.05
+ORD01125,2025-12-02,C0201,Returning,South,Laptop,Electronics,1,667.3,0.05
+ORD01126,2024-05-16,C0125,New,South,Headphones,Electronics,1,79.99,0.15
+ORD01127,2024-09-21,C0252,Returning,North,Coffee Maker,Home,3,93.03,0.0
+ORD01128,2025-03-10,C0007,Returning,West,Backpack,Fashion,3,43.03,0.1
+ORD01129,2024-12-21,C0233,VIP,South,Smartphone,Electronics,3,404.73,0.1
+ORD01130,2024-02-09,C0053,Returning,South,Smartphone,Electronics,2,409.41,0.05
+ORD01131,2024-07-22,C0151,Returning,East,Smartphone,Electronics,2,431.79,0.0
+ORD01132,2024-03-10,C0091,New,South,Watch,Accessories,2,127.44,0.15
+ORD01133,2024-02-24,C0133,New,West,Backpack,Fashion,3,46.42,0.1
+ORD01134,2024-03-24,C0077,New,South,Headphones,Electronics,2,73.33,0.1
+ORD01135,2024-01-16,C0178,Returning,South,Watch,Accessories,3,120.76,0.2
+ORD01136,2025-07-09,C0190,New,East,Smartphone,Electronics,1,403.68,0.0
+ORD01137,2025-07-17,C0096,VIP,East,Headphones,Electronics,2,68.22,0.2
+ORD01138,2024-08-22,C0192,VIP,North,Laptop,Electronics,2,661.6,0.1
+ORD01139,2025-06-15,C0032,VIP,South,Watch,Accessories,2,119.82,0.1
+ORD01140,2024-07-16,C0091,VIP,West,Headphones,Electronics,2,67.01,0.1
+ORD01141,2025-06-14,C0067,New,East,Desk Lamp,Home,3,36.87,0.0
+ORD01142,2025-03-15,C0091,New,West,Smartphone,Electronics,1,389.94,0.2
+ORD01143,2025-02-25,C0207,New,North,Smartphone,Electronics,3,383.66,0.0
+ORD01144,2025-03-13,C0097,New,North,Headphones,Electronics,1,69.91,0.15
+ORD01145,2024-12-04,C0125,Returning,East,Smartphone,Electronics,2,421.77,0.0
+ORD01146,2025-01-18,C0037,Returning,North,Shoes,Fashion,3,83.73,0.05
+ORD01147,2025-11-19,C0252,Returning,North,Smartphone,Electronics,1,437.93,0.0
+ORD01148,2024-12-18,C0231,New,South,Coffee Maker,Home,2,104.97,0.2
+ORD01149,2025-08-04,C0254,New,North,Backpack,Fashion,2,46.32,0.0
+ORD01150,2024-06-11,C0225,VIP,East,Headphones,Electronics,1,82.67,0.0
+ORD01151,2024-10-26,C0019,Returning,South,Shoes,Fashion,2,88.99,0.0
+ORD01152,2024-07-14,C0114,Returning,East,Coffee Maker,Home,3,106.11,0.05
+ORD01153,2025-02-22,C0240,Returning,South,Watch,Accessories,2,127.19,0.15
+ORD01154,2024-03-06,C0153,Returning,South,Backpack,Fashion,1,47.71,0.1
+ORD01155,2025-02-06,C0029,VIP,South,Headphones,Electronics,2,70.69,0.15
+ORD01156,2025-05-27,C0179,Returning,East,Watch,Accessories,1,122.13,0.1
+ORD01157,2024-01-15,C0069,Returning,East,Shoes,Fashion,3,76.18,0.0
+ORD01158,2025-01-05,C0222,Returning,East,Backpack,Fashion,2,43.73,0.1
+ORD01159,2025-12-14,C0099,Returning,North,Coffee Maker,Home,3,97.17,0.2
+ORD01160,2024-11-09,C0037,VIP,South,Shoes,Fashion,3,80.68,0.1
+ORD01161,2024-07-31,C0174,Returning,North,Headphones,Electronics,2,76.38,0.05
+ORD01162,2024-06-15,C0192,New,West,Headphones,Electronics,2,76.76,0.1
+ORD01163,2025-05-29,C0184,New,West,Desk Lamp,Home,1,35.51,0.0
+ORD01164,2025-07-07,C0149,Returning,South,Watch,Accessories,3,133.5,0.2
+ORD01165,2025-12-29,C0021,New,North,Backpack,Fashion,1,46.06,0.0
+ORD01166,2025-11-12,C0202,Returning,West,Headphones,Electronics,1,82.33,0.05
+ORD01167,2025-09-25,C0104,VIP,East,Smartphone,Electronics,3,456.68,0.1
+ORD01168,2025-01-11,C0218,New,West,Shoes,Fashion,2,92.96,0.05
+ORD01169,2024-07-04,C0154,Returning,North,Shoes,Fashion,1,76.3,0.2
+ORD01170,2025-07-01,C0137,Returning,North,Desk Lamp,Home,1,34.0,0.0
+ORD01171,2025-01-08,C0155,Returning,North,Desk Lamp,Home,3,33.63,0.05
+ORD01172,2024-07-17,C0211,New,North,Headphones,Electronics,2,77.02,0.15
+ORD01173,2024-07-14,C0047,Returning,North,Headphones,Electronics,1,68.99,0.1
+ORD01174,2024-07-10,C0106,New,North,Desk Lamp,Home,3,36.35,0.0
+ORD01175,2024-03-13,C0109,New,East,Desk Lamp,Home,3,34.01,0.0
+ORD01176,2025-12-17,C0011,New,North,Headphones,Electronics,3,72.64,0.05
+ORD01177,2024-08-19,C0115,New,North,Headphones,Electronics,3,76.51,0.05
+ORD01178,2024-02-20,C0230,VIP,East,Laptop,Electronics,1,630.78,0.15
+ORD01179,2024-09-13,C0160,Returning,South,Watch,Accessories,2,124.76,0.0
+ORD01180,2024-07-01,C0104,VIP,North,Shoes,Fashion,3,79.45,0.2
+ORD01181,2025-07-08,C0245,Returning,East,Coffee Maker,Home,3,101.72,0.0
+ORD01182,2024-05-03,C0101,Returning,South,Headphones,Electronics,3,69.26,0.0
+ORD01183,2025-01-26,C0161,New,South,Watch,Accessories,3,125.07,0.0
+ORD01184,2024-02-27,C0216,New,East,Laptop,Electronics,1,624.96,0.0
+ORD01185,2025-08-05,C0042,New,South,Laptop,Electronics,1,672.06,0.1
+ORD01186,2025-11-11,C0203,VIP,West,Backpack,Fashion,3,46.93,0.05
+ORD01187,2025-03-04,C0199,New,South,Backpack,Fashion,2,42.08,0.1
+ORD01188,2024-08-01,C0228,Returning,South,Coffee Maker,Home,3,90.23,0.2
+ORD01189,2025-09-08,C0244,Returning,North,Smartphone,Electronics,3,415.01,0.1
+ORD01190,2024-01-19,C0071,New,East,Backpack,Fashion,1,41.07,0.0
+ORD01191,2025-03-16,C0206,Returning,West,Watch,Accessories,2,127.65,0.0
+ORD01192,2024-04-17,C0055,Returning,East,Watch,Accessories,2,126.58,0.1
+ORD01193,2024-01-22,C0099,VIP,West,Shoes,Fashion,3,91.3,0.1
+ORD01194,2024-11-25,C0045,Returning,East,Headphones,Electronics,1,76.55,0.05
+ORD01195,2024-01-16,C0128,New,East,Smartphone,Electronics,3,441.97,0.0
+ORD01196,2024-05-10,C0218,New,South,Shoes,Fashion,2,89.8,0.1
+ORD01197,2024-09-20,C0117,Returning,South,Desk Lamp,Home,1,38.55,0.0
+ORD01198,2024-10-08,C0259,New,South,Smartphone,Electronics,3,376.38,0.05
+ORD01199,2024-08-09,C0180,Returning,East,Backpack,Fashion,1,45.29,0.0
+ORD01200,2024-10-11,C0067,Returning,East,Desk Lamp,Home,3,31.9,0.15
